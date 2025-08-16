@@ -1,0 +1,21 @@
+{
+    "HomePage":{
+        "newCars":"//div[normalize-space()='NEW CARS']",
+        "findNewCars":"//div[contains(text(),'Find New Cars')]"
+    },
+    "NewCarsPage":{
+        "newCarsHeading":"//h1[normalize-space()='New Cars']",
+        "bmwCar":"//img[contains(@title,'BMW Cars')]",
+        "hyundaiCar":"(//img[@title='Hyundai Cars'])[1]",
+        "toyotaCar":"//img[contains(@title,'Toyota Cars')]",
+        "hondaCar":"//img[contains(@title,'Honda Cars')]"
+    },
+    "CarBase":{
+        "carTitle":"//header[1]/h1[not(contains(text(),'New'))]",
+        "carPrice":"//div/div/div[1]/div/div[3]/div/span/span[1]",
+        "carName":"//div/div/div/div/a/h3"
+    },
+    "SearchResultsPage":{
+        "productName":"//div[contains(@class,'product_list')]//h5[contains(@class,'product-name')]"
+    }
+}

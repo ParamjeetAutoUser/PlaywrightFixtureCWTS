@@ -1,0 +1,6 @@
+Searching for car: bmw
+Header of New Cars Page: New Cars
+Car Title: BMW Cars
+Searching for car: hyundai
+Header of New Cars Page: New Cars
+Car Title: Hyundai Cars

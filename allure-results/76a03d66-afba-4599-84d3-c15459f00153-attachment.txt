@@ -1,0 +1,21 @@
+Searching for car: bmw
+Header of New Cars Page: New Cars
+Car Title: BMW Cars
+undefined
+Searching for car: hyundai
+Header of New Cars Page: New Cars
+Car Title: Hyundai Cars
+Car Name: Hyundai Creta, Car Price: Rs. 11.11 Lakh
+Car Name: Hyundai Venue, Car Price: Rs. 7.94 Lakh
+Car Name: Hyundai Grand i10 Nios, Car Price: Rs. 5.98 Lakh
+Car Name: Hyundai Exter, Car Price: Rs. 6.21 Lakh
+Car Name: Hyundai Verna, Car Price: Rs. 11.07 Lakh
+Car Name: Hyundai i20, Car Price: Rs. 7.51 Lakh
+Car Name: Hyundai Aura, Car Price: Rs. 6.54 Lakh
+Car Name: Hyundai Alcazar, Car Price: Rs. 14.99 Lakh
+Car Name: Hyundai i20 N Line, Car Price: Rs. 9.99 Lakh
+Car Name: Hyundai Creta N Line, Car Price: Rs. 16.93 Lakh
+Car Name: Hyundai Creta Electric, Car Price: Rs. 29.27 Lakh
+Car Name: Hyundai Tucson, Car Price: Rs. 12.15 Lakh
+Car Name: Hyundai Venue N Line, Car Price: Rs. 46.05 Lakh
+undefined

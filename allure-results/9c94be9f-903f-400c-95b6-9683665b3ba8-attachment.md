@@ -1,0 +1,593 @@
+# Page snapshot
+
+```yaml
+- banner:
+  - link "CarWale":
+    - /url: /
+    - img "CarWale"
+  - navigation:
+    - list:
+      - listitem: NEW CARS
+      - listitem: USED CARS
+      - listitem: REVIEWS & NEWS
+  - textbox "Input field"
+- text: AD
+- heading "Hyundai Cars" [level=1]
+- text: Hyundai offers 14 car models in India, including 9 cars in SUV category, 2 cars in Sedan category, 3 cars in Hatchback category. Hyundai has 10 upcoming cars in India, Ioniq 5 facelift, New Venue, Ioniq 6, New Santa Fe, Tucson facelift, 2026 Verna, Palisade, Ioniq 9, Staria and Stargazer.
+- paragraph:
+  - strong: "Start of operations in India:"
+- paragraph: Hyundai Motor India Limited, a subsidiary of South Korean automaker Hyundai Motor Company, entered India in 1996 and opened its innings with the successful launch of the Hyundai Santro in 1998. Since then, it has grown its product portfolio across various body styles and has emerged as one of the top five car manufacturers in India.
+- paragraph:
+  - strong: "Market share:"
+- paragraph: Hyundai has a significant market share in India's automotive industry, holding the position as the second-largest carmaker in the country with a 15 per cent market share. It sells hatchbacks, sedans, SUVs, and EVs.
+- paragraph:
+  - strong: "Key Aspects:"
+- paragraph: Hyundai is renowned in India for its reliable, feature-rich, and stylish vehicles at competitive prices. The brand's strength lies in offering innovative features, modern design, and a wide range of choices to suit diverse customer preferences.
+- paragraph:
+  - strong: "Competitors:"
+- paragraph: In India, Hyundai faces competition from various car manufacturers, including Maruti Suzuki, Tata, Honda, Mahindra, MG, Renault, Nissan, Toyota, and Kia.
+- paragraph:
+  - strong: "Services Offered:"
+- paragraph: Hyundai Subscription offers a flexible and affordable way to drive a brand-new car without ownership. With zero down payment and road tax, customers can choose their desired car, opt for monthly or yearly subscriptions, and keep it for up to 48 months. After a 12-month lock-in period, subscribers can opt-out anytime, or choose to buy the car at a pre-determined settlement value.
+- heading "Hyundai Cars Price List (July 2025) in India" [level=2]
+- text: "Hyundai car price starts at Rs 5.98 Lakh for the cheapest model which is Grand i10 Nios and the price of most expensive model, which is Ioniq 5 starts at Rs 46.05 Lakh. The prices for the top 5 popular Hyundai Cars are: Hyundai Creta Price is Rs. 11.11 Lakh, Hyundai Venue Price is Rs. 7.94 Lakh, Hyundai Exter Price is Rs. 6.21 Lakh, Hyundai Grand i10 Nios Price is Rs. 5.98 Lakh and Hyundai Verna Price is Rs. 11.07 Lakh."
+- table:
+  - rowgroup:
+    - row "MODEL PRICE":
+      - cell "MODEL"
+      - cell "PRICE"
+  - rowgroup:
+    - row "Hyundai Creta Rs. 11.11 Lakh":
+      - cell "Hyundai Creta"
+      - cell "Rs. 11.11 Lakh"
+    - row "Hyundai Venue Rs. 7.94 Lakh":
+      - cell "Hyundai Venue"
+      - cell "Rs. 7.94 Lakh"
+    - row "Hyundai Exter Rs. 6.21 Lakh":
+      - cell "Hyundai Exter"
+      - cell "Rs. 6.21 Lakh"
+    - row "Hyundai Grand i10 Nios Rs. 5.98 Lakh":
+      - cell "Hyundai Grand i10 Nios"
+      - cell "Rs. 5.98 Lakh"
+    - row "Hyundai Verna Rs. 11.07 Lakh":
+      - cell "Hyundai Verna"
+      - cell "Rs. 11.07 Lakh"
+    - row "Hyundai i20 Rs. 7.51 Lakh":
+      - cell "Hyundai i20"
+      - cell "Rs. 7.51 Lakh"
+    - row "Hyundai Aura Rs. 6.54 Lakh":
+      - cell "Hyundai Aura"
+      - cell "Rs. 6.54 Lakh"
+    - row "Hyundai Alcazar Rs. 14.99 Lakh":
+      - cell "Hyundai Alcazar"
+      - cell "Rs. 14.99 Lakh"
+    - row "Hyundai Creta Electric Rs. 17.99 Lakh":
+      - cell "Hyundai Creta Electric"
+      - cell "Rs. 17.99 Lakh"
+    - row "Hyundai i20 N Line Rs. 9.99 Lakh":
+      - cell "Hyundai i20 N Line"
+      - cell "Rs. 9.99 Lakh"
+    - row "Hyundai Tucson Rs. 29.27 Lakh":
+      - cell "Hyundai Tucson"
+      - cell "Rs. 29.27 Lakh"
+    - row "Hyundai Creta N Line Rs. 16.93 Lakh":
+      - cell "Hyundai Creta N Line"
+      - cell "Rs. 16.93 Lakh"
+    - row "Hyundai Ioniq 5 Rs. 46.05 Lakh":
+      - cell "Hyundai Ioniq 5"
+      - cell "Rs. 46.05 Lakh"
+    - row "Hyundai Venue N Line Rs. 12.15 Lakh":
+      - cell "Hyundai Venue N Line"
+      - cell "Rs. 12.15 Lakh"
+    - row "Hyundai Ioniq 5 facelift Rs. 36.37 Lakh":
+      - cell "Hyundai Ioniq 5 facelift"
+      - cell "Rs. 36.37 Lakh"
+    - row "Hyundai New Venue Rs. 7.90 Lakh":
+      - cell "Hyundai New Venue"
+      - cell "Rs. 7.90 Lakh"
+    - row "Hyundai Ioniq 6 Rs. 50.00 Lakh":
+      - cell "Hyundai Ioniq 6"
+      - cell "Rs. 50.00 Lakh"
+    - row "Hyundai New Santa Fe Rs. 45.00 Lakh":
+      - cell "Hyundai New Santa Fe"
+      - cell "Rs. 45.00 Lakh"
+    - row "Hyundai Tucson facelift Rs. 29.00 Lakh":
+      - cell "Hyundai Tucson facelift"
+      - cell "Rs. 29.00 Lakh"
+    - row "Hyundai 2026 Verna Rs. 12.00 Lakh":
+      - cell "Hyundai 2026 Verna"
+      - cell "Rs. 12.00 Lakh"
+    - row "Hyundai Palisade Rs. 40.00 Lakh":
+      - cell "Hyundai Palisade"
+      - cell "Rs. 40.00 Lakh"
+    - row "Hyundai Ioniq 9 Rs. 1.20 Crore":
+      - cell "Hyundai Ioniq 9"
+      - cell "Rs. 1.20 Crore"
+    - row "Hyundai Staria Rs. 55.00 Lakh":
+      - cell "Hyundai Staria"
+      - cell "Rs. 55.00 Lakh"
+    - row "Hyundai Stargazer Rs. 9.60 Lakh":
+      - cell "Hyundai Stargazer"
+      - cell "Rs. 9.60 Lakh"
+- button "...more"
+- heading "Hyundai Car Models" [level=2]
+- text: Filter By Make Budget Body Type More Filter Sort by
+- combobox "Select field":
+  - option "Select option" [disabled]
+  - option "Popularity" [selected]
+  - option "Price - Low to High"
+  - option "Price - High to Low"
+- list:
+  - listitem:
+    - link "Hyundai Creta":
+      - /url: /hyundai-cars/creta/
+      - img "Hyundai Creta"
+    - img "rating icon"
+    - paragraph: 4.6/5
+    - text: 426 Ratings
+    - link "Hyundai Creta":
+      - /url: /hyundai-cars/creta/
+      - heading "Hyundai Creta" [level=3]
+    - text: 113-158 bhp Rs. 11.11 Lakh onwards Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/creta/price-in-mumbai/
+    - text: HEAD-TURNER Ad
+    - link "Citroen Basalt Drive bold. Look bold - with a unique coupe roof design. Citroen Basalt Rs. 8.32 Lakh onwards Citroen Basalt also with a cabin that feels like a luxury upgrade.":
+      - /url: /citroen-cars/basalt/
+      - img "Citroen Basalt"
+      - paragraph: Drive bold. Look bold - with a unique coupe roof design.
+      - paragraph: Citroen Basalt
+      - paragraph: Rs. 8.32 Lakh onwards
+      - text: Citroen Basalt also with a cabin that feels like a luxury upgrade.
+  - listitem:
+    - link "Hyundai Venue":
+      - /url: /hyundai-cars/venue/
+      - img "Hyundai Venue"
+    - img "rating icon"
+    - paragraph: 4.6/5
+    - text: 462 Ratings
+    - link "Hyundai Venue":
+      - /url: /hyundai-cars/venue/
+      - heading "Hyundai Venue" [level=3]
+    - text: 17-23 kmpl | 82-118 bhp Rs. 7.94 Lakh onwards
+    - link "Offers":
+      - /url: /hyundai-cars/venue/?showOfferUpfront=true
+    - text: Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/venue/price-in-mumbai/
+  - listitem:
+    - link "Hyundai Exter":
+      - /url: /hyundai-cars/exter/
+      - img "Hyundai Exter"
+    - img "rating icon"
+    - paragraph: 4.6/5
+    - text: 713 Ratings
+    - link "Hyundai Exter":
+      - /url: /hyundai-cars/exter/
+      - heading "Hyundai Exter" [level=3]
+    - text: 19-27 kmpl | 68-82 bhp Rs. 6.21 Lakh onwards
+    - link "Offers":
+      - /url: /hyundai-cars/exter/?showOfferUpfront=true
+    - text: Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/exter/price-in-mumbai/
+  - listitem:
+    - link "Hyundai Grand i10 Nios":
+      - /url: /hyundai-cars/grand-i10-nios/
+      - img "Hyundai Grand i10 Nios"
+    - img "rating icon"
+    - paragraph: 4.6/5
+    - text: 308 Ratings
+    - link "Hyundai Grand i10 Nios":
+      - /url: /hyundai-cars/grand-i10-nios/
+      - heading "Hyundai Grand i10 Nios" [level=3]
+    - text: 2 Star Safety | 68-82 bhp Rs. 5.98 Lakh onwards
+    - link "Offers":
+      - /url: /hyundai-cars/grand-i10-nios/?showOfferUpfront=true
+    - text: Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/grand-i10-nios/price-in-mumbai/
+  - listitem:
+    - link "Hyundai Verna":
+      - /url: /hyundai-cars/verna/
+      - img "Hyundai Verna"
+    - img "rating icon"
+    - paragraph: 4.7/5
+    - text: 335 Ratings
+    - link "Hyundai Verna":
+      - /url: /hyundai-cars/verna/
+      - heading "Hyundai Verna" [level=3]
+    - text: 5 Star Safety | 18-20 kmpl | 113-158 bhp Rs. 11.07 Lakh onwards Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/verna/price-in-mumbai/
+  - listitem:
+    - link "Hyundai i20":
+      - /url: /hyundai-cars/i20/
+      - img "Hyundai i20"
+    - img "rating icon"
+    - paragraph: 4.6/5
+    - text: 282 Ratings
+    - link "Hyundai i20":
+      - /url: /hyundai-cars/i20/
+      - heading "Hyundai i20" [level=3]
+    - text: 3 Star Safety | 82-87 bhp Rs. 7.51 Lakh onwards
+    - link "Offers":
+      - /url: /hyundai-cars/i20/?showOfferUpfront=true
+    - text: Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/i20/price-in-mumbai/
+  - listitem:
+    - link "Hyundai Aura":
+      - /url: /hyundai-cars/aura/
+      - img "Hyundai Aura"
+    - img "rating icon"
+    - paragraph: 4.5/5
+    - text: 219 Ratings
+    - link "Hyundai Aura":
+      - /url: /hyundai-cars/aura/
+      - heading "Hyundai Aura" [level=3]
+    - text: 2 Star Safety | 68-82 bhp Rs. 6.54 Lakh onwards Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/aura/price-in-mumbai/
+  - listitem:
+    - link "Hyundai Alcazar":
+      - /url: /hyundai-cars/alcazar/
+      - img "Hyundai Alcazar"
+    - img "rating icon"
+    - paragraph: 4.6/5
+    - text: 61 Ratings
+    - link "Hyundai Alcazar":
+      - /url: /hyundai-cars/alcazar/
+      - heading "Hyundai Alcazar" [level=3]
+    - text: 114-158 bhp Rs. 14.99 Lakh onwards Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/alcazar/price-in-mumbai/
+  - listitem:
+    - link "Hyundai Creta Electric":
+      - /url: /hyundai-cars/creta-electric/
+      - img "Hyundai Creta Electric"
+    - img "rating icon"
+    - paragraph: 4.7/5
+    - text: 31 Ratings
+    - link "Hyundai Creta Electric":
+      - /url: /hyundai-cars/creta-electric/
+      - heading "Hyundai Creta Electric" [level=3]
+    - text: Rs. 17.99 Lakh onwards Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/creta-electric/price-in-mumbai/
+  - listitem:
+    - link "Hyundai i20 N Line":
+      - /url: /hyundai-cars/i20-n-line/
+      - img "Hyundai i20 N Line"
+    - img "rating icon"
+    - paragraph: 4.6/5
+    - text: 45 Ratings
+    - link "Hyundai i20 N Line":
+      - /url: /hyundai-cars/i20-n-line/
+      - heading "Hyundai i20 N Line" [level=3]
+    - text: 118 bhp Rs. 9.99 Lakh onwards Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/i20-n-line/price-in-mumbai/
+  - listitem:
+    - link "Hyundai Tucson":
+      - /url: /hyundai-cars/tucson/
+      - img "Hyundai Tucson"
+    - img "rating icon"
+    - paragraph: 4/5
+    - text: 74 Ratings
+    - link "Hyundai Tucson":
+      - /url: /hyundai-cars/tucson/
+      - heading "Hyundai Tucson" [level=3]
+    - text: 5 Star Safety | 154-184 bhp Rs. 29.27 Lakh onwards Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/tucson/price-in-mumbai/
+  - listitem:
+    - link "Hyundai Creta N Line":
+      - /url: /hyundai-cars/creta-n-line/
+      - img "Hyundai Creta N Line"
+    - img "rating icon"
+    - paragraph: 4.7/5
+    - text: 30 Ratings
+    - link "Hyundai Creta N Line":
+      - /url: /hyundai-cars/creta-n-line/
+      - heading "Hyundai Creta N Line" [level=3]
+    - text: 158 bhp Rs. 16.93 Lakh onwards Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/creta-n-line/price-in-mumbai/
+  - listitem:
+    - link "Hyundai Ioniq 5":
+      - /url: /hyundai-cars/ioniq-5/
+      - img "Hyundai Ioniq 5"
+    - img "rating icon"
+    - paragraph: 4.5/5
+    - text: 54 Ratings
+    - link "Hyundai Ioniq 5":
+      - /url: /hyundai-cars/ioniq-5/
+      - heading "Hyundai Ioniq 5" [level=3]
+    - text: 5 Star Safety Rs. 46.05 Lakh onwards Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/ioniq-5/price-in-mumbai/
+  - listitem:
+    - link "Hyundai Venue N Line":
+      - /url: /hyundai-cars/venue-n-line/
+      - img "Hyundai Venue N Line"
+    - img "rating icon"
+    - paragraph: 4.8/5
+    - text: 22 Ratings
+    - link "Hyundai Venue N Line":
+      - /url: /hyundai-cars/venue-n-line/
+      - heading "Hyundai Venue N Line" [level=3]
+    - text: 18 kmpl | 118 bhp Rs. 12.15 Lakh onwards Avg. Ex-Showroom price
+    - link "Check On Road Price":
+      - /url: /hyundai-cars/venue-n-line/price-in-mumbai/
+  - listitem:
+    - link "Upcoming Hyundai Ioniq 5 facelift":
+      - /url: /hyundai-cars/ioniq-5-facelift/
+      - text: Upcoming
+      - img "Hyundai Ioniq 5 facelift"
+    - link "Hyundai Ioniq 5 facelift":
+      - /url: /hyundai-cars/ioniq-5-facelift/
+      - heading "Hyundai Ioniq 5 facelift" [level=3]
+    - text: Rs. 36.37 LakhEstimated price Expected launch - September 2025 (Tentative)
+  - listitem:
+    - link "Upcoming Hyundai New Venue":
+      - /url: /hyundai-cars/new-venue/
+      - text: Upcoming
+      - img "Hyundai New Venue"
+    - link "Hyundai New Venue":
+      - /url: /hyundai-cars/new-venue/
+      - heading "Hyundai New Venue" [level=3]
+    - text: Rs. 7.90 LakhEstimated price Expected launch - October 2025 (Tentative)
+  - listitem:
+    - link "Upcoming Hyundai Ioniq 6":
+      - /url: /hyundai-cars/ioniq-6/
+      - text: Upcoming
+      - img "Hyundai Ioniq 6"
+    - link "Hyundai Ioniq 6":
+      - /url: /hyundai-cars/ioniq-6/
+      - heading "Hyundai Ioniq 6" [level=3]
+    - text: Rs. 50.00 LakhEstimated price Expected launch - October 2025 (Tentative)
+  - listitem:
+    - link "Upcoming Hyundai New Santa Fe":
+      - /url: /hyundai-cars/new-santa-fe/
+      - text: Upcoming
+      - img "Hyundai New Santa Fe"
+    - link "Hyundai New Santa Fe":
+      - /url: /hyundai-cars/new-santa-fe/
+      - heading "Hyundai New Santa Fe" [level=3]
+    - text: Rs. 45.00 LakhEstimated price Expected launch - November 2025 (Tentative)
+  - listitem:
+    - link "Upcoming Hyundai Tucson facelift":
+      - /url: /hyundai-cars/tucson-facelift/
+      - text: Upcoming
+      - img "Hyundai Tucson facelift"
+    - link "Hyundai Tucson facelift":
+      - /url: /hyundai-cars/tucson-facelift/
+      - heading "Hyundai Tucson facelift" [level=3]
+    - text: Rs. 29.00 LakhEstimated price Expected launch - January 2026 (Tentative)
+  - listitem:
+    - link "Upcoming Hyundai 2026 Verna":
+      - /url: /hyundai-cars/2026-verna/
+      - text: Upcoming
+      - img "Hyundai 2026 Verna"
+    - link "Hyundai 2026 Verna":
+      - /url: /hyundai-cars/2026-verna/
+      - heading "Hyundai 2026 Verna" [level=3]
+    - text: Rs. 12.00 LakhEstimated price Expected launch - February 2026 (Tentative)
+  - listitem:
+    - link "Upcoming Hyundai Palisade":
+      - /url: /hyundai-cars/palisade/
+      - text: Upcoming
+      - img "Hyundai Palisade"
+    - link "Hyundai Palisade":
+      - /url: /hyundai-cars/palisade/
+      - heading "Hyundai Palisade" [level=3]
+    - text: Rs. 40.00 LakhEstimated price Expected launch - March 2026 (Tentative)
+  - listitem:
+    - link "Upcoming Hyundai Ioniq 9":
+      - /url: /hyundai-cars/ioniq-9/
+      - text: Upcoming
+      - img "Hyundai Ioniq 9"
+    - link "Hyundai Ioniq 9":
+      - /url: /hyundai-cars/ioniq-9/
+      - heading "Hyundai Ioniq 9" [level=3]
+    - text: Rs. 1.20 CroreEstimated price Expected launch - March 2026 (Tentative)
+  - listitem:
+    - link "Upcoming Hyundai Staria":
+      - /url: /hyundai-cars/staria/
+      - text: Upcoming
+      - img "Hyundai Staria"
+    - link "Hyundai Staria":
+      - /url: /hyundai-cars/staria/
+      - heading "Hyundai Staria" [level=3]
+    - text: Rs. 55.00 LakhEstimated price Expected launch - 17th June 2026
+  - listitem:
+    - link "Upcoming Hyundai Stargazer":
+      - /url: /hyundai-cars/stargazer/
+      - text: Upcoming
+      - img "Hyundai Stargazer"
+    - link "Hyundai Stargazer":
+      - /url: /hyundai-cars/stargazer/
+      - heading "Hyundai Stargazer" [level=3]
+    - text: Rs. 9.60 LakhEstimated price Expected launch - July 2026 (Tentative)
+- text: AD
+- heading "Similar Brands" [level=2]
+- list:
+  - listitem:
+    - link "Maruti Suzuki Cars Maruti Suzuki":
+      - /url: /maruti-suzuki-cars/
+      - img "Maruti Suzuki Cars"
+      - text: Maruti Suzuki
+  - listitem:
+    - link "Mahindra Cars Mahindra":
+      - /url: /mahindra-cars/
+      - img "Mahindra Cars"
+      - text: Mahindra
+  - listitem:
+    - link "Tata Cars Tata":
+      - /url: /tata-cars/
+      - img "Tata Cars"
+      - text: Tata
+  - listitem:
+    - link "Honda Cars Honda":
+      - /url: /honda-cars/
+      - img "Honda Cars"
+      - text: Honda
+  - listitem:
+    - link "Toyota Cars Toyota":
+      - /url: /toyota-cars/
+      - img "Toyota Cars"
+      - text: Toyota
+  - listitem:
+    - link "Kia Cars Kia":
+      - /url: /kia-cars/
+      - img "Kia Cars"
+      - text: Kia
+  - listitem:
+    - link "Renault Cars Renault":
+      - /url: /renault-cars/
+      - img "Renault Cars"
+      - text: Renault
+  - listitem:
+    - link "Skoda Cars Skoda":
+      - /url: /skoda-cars/
+      - img "Skoda Cars"
+      - text: Skoda
+  - listitem:
+    - link "MG Cars MG":
+      - /url: /mg-cars/
+      - img "MG Cars"
+      - text: MG
+- button "[object Object]": View More Brands
+- text: AD
+- heading "Car Buyer's Tools" [level=2]
+- link "Locate Dealer Hyundai Dealers Locate Hyundai Dealers":
+  - /url: /new/hyundai-dealers/
+  - img "Locate Dealer"
+  - text: Hyundai Dealers Locate Hyundai Dealers
+- link "Instant Car Loan Instant Car Loan Apply and Get Best Car Loan Offers within minutes":
+  - /url: /car-loan/?pageId=105&propertyId=57&newPageId=5&origin=1
+  - img "Instant Car Loan"
+  - text: Instant Car Loan Apply and Get Best Car Loan Offers within minutes
+- heading "Popular Brands" [level=2]
+- list:
+  - listitem:
+    - link "BMW Cars BMW":
+      - /url: /bmw-cars/
+      - img "BMW Cars"
+      - text: BMW
+  - listitem:
+    - link "Mercedes-Benz Cars Mercedes-Benz":
+      - /url: /mercedes-benz-cars/
+      - img "Mercedes-Benz Cars"
+      - text: Mercedes-Benz
+  - listitem:
+    - link "Land Rover Cars Land Rover":
+      - /url: /land-rover-cars/
+      - img "Land Rover Cars"
+      - text: Land Rover
+  - listitem:
+    - link "Volkswagen Cars Volkswagen":
+      - /url: /volkswagen-cars/
+      - img "Volkswagen Cars"
+      - text: Volkswagen
+  - listitem:
+    - link "Citroen Cars Citroen":
+      - /url: /citroen-cars/
+      - img "Citroen Cars"
+      - text: Citroen
+  - listitem:
+    - link "Jeep Cars Jeep":
+      - /url: /jeep-cars/
+      - img "Jeep Cars"
+      - text: Jeep
+  - listitem:
+    - link "Audi Cars Audi":
+      - /url: /audi-cars/
+      - img "Audi Cars"
+      - text: Audi
+  - listitem:
+    - link "Nissan Cars Nissan":
+      - /url: /nissan-cars/
+      - img "Nissan Cars"
+      - text: Nissan
+  - listitem:
+    - link "BYD Cars BYD":
+      - /url: /byd-cars/
+      - img "BYD Cars"
+      - text: BYD
+- button "[object Object]": View More Brands
+- text: AD
+- list:
+  - listitem:
+    - link "Home":
+      - /url: /
+  - listitem: Hyundai Cars
+- text: Buying a New Car? Ask the Experts 08068441441 (Toll free)
+- contentinfo:
+  - text: Language:English
+  - link "हिंदी":
+    - /url: /hi/hyundai-cars/
+  - link "About Us":
+    - /url: /about-us/
+  - link "Careers":
+    - /url: /career/
+  - link "Terms & Conditions":
+    - /url: /used/sell/terms/
+  - link "Advertise":
+    - /url: /contactus/
+  - paragraph: Connect with us
+  - link "Facebook":
+    - /url: https://www.facebook.com/CarWale/
+  - link "Twitter":
+    - /url: https://twitter.com/carwale/
+  - link "YouTube":
+    - /url: https://www.youtube.com/user/CARWALE/featured
+  - link "LinkedIn":
+    - /url: https://in.linkedin.com/company/automotive-exchange-private-limited-carwale-com-
+  - link "Instagram":
+    - /url: https://www.instagram.com/carwaleindia/?hl=en
+  - paragraph: Download Mobile App
+  - list:
+    - listitem:
+      - link "CarWale Android App Download CarWale iOS App":
+        - /url: https://apps.apple.com/in/app/carwale-buy-new-used-cars/id910137745
+        - text: CarWale Android App
+        - img "Download CarWale iOS App"
+    - listitem:
+      - link "CarWale Android App Download CarWale Android App":
+        - /url: https://play.google.com/store/apps/details?id=com.carwale&referrer=utm_source%3DCarWaleMsite%26utm_medium%3DFooter%26utm_campaign=CarWale%2520MobilesiteFooter
+        - text: CarWale Android App
+        - img "Download CarWale Android App"
+  - list:
+    - listitem: CarWale
+    - listitem:
+      - link "BikeWale":
+        - /url: https://www.bikewale.com/
+    - listitem:
+      - link "CarTrade":
+        - /url: https://www.cartrade.com/
+    - listitem:
+      - link "Mobility Outlook":
+        - /url: https://www.mobilityoutlook.com/
+    - listitem:
+      - link "OLX":
+        - /url: https://www.olx.in/
+    - listitem: abSure
+  - paragraph: ©CarTrade Tech.
+  - link "Visitor Agreement":
+    - /url: /visitor-agreement/
+  - text: "&"
+  - link "Privacy Policy":
+    - /url: /privacy-policy/
+- paragraph: Login to CarWale
+- paragraph: Login to CarWale for a more personalised experience
+- button "Close Popup"
+- text: Contact Number* +91
+- textbox "Input field"
+- group "Contact Number*"
+- button "Get OTP"
+- text: Or Continue with
+- img "Whatsapp"
+- text: Whatsapp
+```

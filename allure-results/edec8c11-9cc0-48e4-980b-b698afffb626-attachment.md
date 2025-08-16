@@ -1,0 +1,657 @@
+# Page snapshot
+
+```yaml
+- banner:
+  - link "CarWale":
+    - /url: /
+    - img "CarWale"
+  - navigation:
+    - list:
+      - listitem: NEW CARS
+      - listitem: USED CARS
+      - listitem: REVIEWS & NEWS
+  - textbox "Input field"
+  - radio "Continue in English" [checked]
+  - text: Continue in English
+  - radio "हिंदी में पढ़ें"
+  - text: हिंदी में पढ़ें
+- button
+- heading "Find Your Right Car" [level=1]
+- text: Select City Type to select car name Search City e.g. Mumbai
+- switch "New Used" [checked]
+- textbox "Input field"
+- group "Type to select car name Search City e.g. Mumbai"
+- img "arrow-icon"
+- button "Budget"
+- button "Body Type"
+- button "Fuel Type"
+- button "Transmission"
+- button "All Filters"
+- text: Buy Used Cars in
+- list:
+  - listitem: Mumbai
+  - listitem: Bangalore
+  - listitem: Delhi
+  - listitem: Pune
+  - listitem: Navi Mumbai
+- paragraph:
+  - link "Sell Car":
+    - /url: /used/sell-car/?originId=8
+  - text: "|"
+  - link "Check Car Valuation":
+    - /url: /used/carvaluation/
+- text: Trending Cars
+- img "Volkswagen Taigun"
+- link "Taigun":
+  - /url: /volkswagen-cars/taigun/
+- paragraph: Ad
+- img "Mahindra Bolero 2025"
+- link "Bolero 2025":
+  - /url: /mahindra-cars/bolero-2025/
+- img "Toyota Urban Cruiser Hyryder"
+- link "Urban Cruiser Hyryder":
+  - /url: /toyota-cars/hyryder/
+- img "Mahindra XUV700"
+- link "XUV700":
+  - /url: /mahindra-cars/xuv700/
+- img "Hyundai Creta"
+- link "Creta":
+  - /url: /hyundai-cars/creta/
+- img "Maruti Suzuki Brezza"
+- link "Brezza":
+  - /url: /maruti-suzuki-cars/brezza/
+- img "Mahindra Scorpio N"
+- link "Scorpio N":
+  - /url: /mahindra-cars/scorpio-n/
+- img "Skoda Kylaq"
+- link "Kylaq":
+  - /url: /skoda-cars/kylaq/
+- img "Maruti Suzuki Grand Vitara"
+- link "Grand Vitara":
+  - /url: /maruti-suzuki-cars/grand-vitara/
+- img "Mahindra Thar Roxx"
+- link "Thar Roxx":
+  - /url: /mahindra-cars/thar-roxx/
+- link "Car Icon Explore New Cars":
+  - /url: /new-cars/
+  - img "Car Icon"
+  - text: Explore New Cars
+- heading "Cars by Budget" [level=2]
+- list:
+  - listitem: Cars Under 10 Lakh
+  - listitem: 10 - 20 Lakh
+  - listitem: 20 - 30 Lakh
+  - listitem: Luxury Cars
+- img "Tata Nexon"
+- link "Tata Nexon":
+  - /url: /tata-cars/nexon/
+- text: Rs. 8.00 - 15.60 Lakh View Price Breakup
+- img "Renault Triber"
+- link "Renault Triber":
+  - /url: /renault-cars/triber/
+- text: Rs. 6.30 - 9.17 Lakh View Price Breakup
+- img "Mahindra XUV 3XO"
+- link "Mahindra XUV 3XO":
+  - /url: /mahindra-cars/xuv-3xo/
+- text: Rs. 7.99 - 15.80 Lakh View Price Breakup
+- img "Maruti Suzuki Swift"
+- link "Maruti Swift":
+  - /url: /maruti-suzuki-cars/swift/
+- text: Rs. 6.49 - 9.64 Lakh View Price Breakup
+- img "Tata Punch"
+- link "Tata Punch":
+  - /url: /tata-cars/punch/
+- text: Rs. 6.20 - 10.32 Lakh View Price Breakup
+- img "Maruti Suzuki Dzire"
+- link "Maruti Dzire":
+  - /url: /maruti-suzuki-cars/dzire/
+- text: Rs. 6.84 - 10.19 Lakh View Price Breakup
+- img "Maruti Suzuki Fronx"
+- link "Maruti Fronx":
+  - /url: /maruti-suzuki-cars/fronx/
+- text: Rs. 7.59 - 13.06 Lakh View Price Breakup
+- img "Hyundai Venue"
+- link "Hyundai Venue":
+  - /url: /hyundai-cars/venue/
+- text: Rs. 7.94 - 13.62 Lakh View Price Breakup
+- img "Maruti Suzuki Baleno"
+- link "Maruti Baleno":
+  - /url: /maruti-suzuki-cars/baleno/
+- text: Rs. 6.74 - 9.96 Lakh View Price Breakup Showing Avg. Ex-Showroom Price, Select City
+- button "All Cars Under 10 Lakh"
+- heading "Get Offers on Popular Cars" [level=2]
+- img "Jeep Compass"
+- link "Jeep Compass":
+  - /url: /jeep-cars/compass/
+- text: Rs. 18.99 Lakh onwards
+- link "Check On Road Price":
+  - /url: /jeep-cars/compass/price-in-mumbai/
+- img "Renault Kiger"
+- link "Renault Kiger":
+  - /url: /renault-cars/kiger/
+- text: Rs. 6.15 Lakh onwards
+- link "Check On Road Price":
+  - /url: /renault-cars/kiger/price-in-mumbai/
+- img "Toyota Glanza"
+- link "Toyota Glanza":
+  - /url: /toyota-cars/glanza/
+- text: Rs. 6.99 Lakh onwards
+- link "Check On Road Price":
+  - /url: /toyota-cars/glanza/price-in-mumbai/
+- img "Nissan Magnite"
+- link "Nissan Magnite":
+  - /url: /nissan-cars/magnite/
+- text: Rs. 6.14 Lakh onwards
+- link "Check On Road Price":
+  - /url: /nissan-cars/magnite/price-in-mumbai/
+- img "Honda City"
+- link "Honda City":
+  - /url: /honda-cars/city/
+- text: Rs. 12.42 Lakh onwards
+- link "Check On Road Price":
+  - /url: /honda-cars/city/price-in-mumbai/
+- img "Skoda Slavia"
+- link "Skoda Slavia":
+  - /url: /skoda-cars/slavia/
+- text: Rs. 10.49 Lakh onwards
+- link "Check On Road Price":
+  - /url: /skoda-cars/slavia/price-in-mumbai/
+- img "Volkswagen Virtus"
+- link "Volkswagen Virtus":
+  - /url: /volkswagen-cars/virtus/
+- text: Rs. 11.56 Lakh onwards
+- link "Check On Road Price":
+  - /url: /volkswagen-cars/virtus/price-in-mumbai/
+- img "Honda Elevate"
+- link "Honda Elevate":
+  - /url: /honda-cars/elevate/
+- text: Rs. 11.95 Lakh onwards
+- link "Check On Road Price":
+  - /url: /honda-cars/elevate/price-in-mumbai/
+- heading "All Brands" [level=2]
+- list:
+  - listitem:
+    - link "Maruti Suzuki Cars Maruti Suzuki":
+      - /url: /maruti-suzuki-cars/
+      - img "Maruti Suzuki Cars"
+      - text: Maruti Suzuki
+  - listitem:
+    - link "Mahindra Cars Mahindra":
+      - /url: /mahindra-cars/
+      - img "Mahindra Cars"
+      - text: Mahindra
+  - listitem:
+    - link "Tata Cars Tata":
+      - /url: /tata-cars/
+      - img "Tata Cars"
+      - text: Tata
+  - listitem:
+    - link "Hyundai Cars Hyundai":
+      - /url: /hyundai-cars/
+      - img "Hyundai Cars"
+      - text: Hyundai
+  - listitem:
+    - link "Toyota Cars Toyota":
+      - /url: /toyota-cars/
+      - img "Toyota Cars"
+      - text: Toyota
+  - listitem:
+    - link "Kia Cars Kia":
+      - /url: /kia-cars/
+      - img "Kia Cars"
+      - text: Kia
+  - listitem:
+    - link "BMW Cars BMW":
+      - /url: /bmw-cars/
+      - img "BMW Cars"
+      - text: BMW
+  - listitem:
+    - link "Skoda Cars Skoda":
+      - /url: /skoda-cars/
+      - img "Skoda Cars"
+      - text: Skoda
+  - listitem:
+    - link "Mercedes-Benz Cars Mercedes-Benz":
+      - /url: /mercedes-benz-cars/
+      - img "Mercedes-Benz Cars"
+      - text: Mercedes-Benz
+  - listitem:
+    - link "Renault Cars Renault":
+      - /url: /renault-cars/
+      - img "Renault Cars"
+      - text: Renault
+  - listitem:
+    - link "Land Rover Cars Land Rover":
+      - /url: /land-rover-cars/
+      - img "Land Rover Cars"
+      - text: Land Rover
+  - listitem:
+    - link "MG Cars MG":
+      - /url: /mg-cars/
+      - img "MG Cars"
+      - text: MG
+- button "[object Object]": View More Brands
+- heading "Find The Cars Of Your Choice" [level=2]
+- text: Budget
+- link "Under 5 Lakh":
+  - /url: /new/best-cars-under-5-lakh/
+- link "Under 10 Lakh":
+  - /url: /new/best-cars-under-10-lakh/
+- link "Under 15 Lakh":
+  - /url: /new/best-cars-under-15-lakh/
+- text: Body Type
+- link "SUV":
+  - /url: /new/best-suvs/
+- link "Hatchback":
+  - /url: /new/best-hatchbacks/
+- link "Sedan":
+  - /url: /new/sedan-cars/
+- text: Fuel Type & Others
+- link "Electric":
+  - /url: /new/electric-cars/
+- link "Hybrid":
+  - /url: /new/hybrid-cars/
+- link "CNG":
+  - /url: /new/cng-cars/
+- link "7 Seater":
+  - /url: /new/7-seater-cars/
+- link "Automatic":
+  - /url: /new/best-automatic-cars/
+- link "View More Filters":
+  - /url: ""
+- heading "Upcoming and Recently Launched Cars" [level=2]
+- list:
+  - listitem: Upcoming Cars
+  - listitem: Just Launched Cars
+- img "Renault Kiger facelift"
+- link "Renault Kiger facelift":
+  - /url: /renault-cars/kiger-facelift/
+- text: Rs. 6.20 - 11.50 Lakh 24th Aug 2025
+- img "Mahindra XEV 7e"
+- link "Mahindra XEV 7e":
+  - /url: /mahindra-cars/xev-7e/
+- text: Rs. 21.00 - 30.00 Lakh Aug 2025 (Tentative)
+- img "Mahindra XUV 3XO EV"
+- link "Mahindra XUV 3XO EV":
+  - /url: /mahindra-cars/xuv-3xo-ev/
+- text: Rs. 15.00 - 18.00 Lakh Aug 2025 (Tentative)
+- img "Maruti Suzuki e Vitara"
+- link "Maruti e Vitara":
+  - /url: /maruti-suzuki-cars/e-vitara/
+- text: Rs. 20.00 - 25.00 Lakh 3rd Sep 2025
+- img "Tata Sierra EV"
+- link "Tata Sierra EV":
+  - /url: /tata-cars/sierra-ev/
+- text: Rs. 25.00 - 30.00 Lakh Sep 2025
+- img "Vinfast VF 6"
+- link "Vinfast VF 6":
+  - /url: /vinfast-cars/vf-6/
+- text: Rs. 18.00 - 24.00 Lakh Sep 2025 (Tentative)
+- img "MG Majestor"
+- link "MG Majestor":
+  - /url: /mg-cars/majestor/
+- text: Rs. 40.00 - 45.00 Lakh Sep 2025 (Tentative)
+- img "Vinfast VF 7"
+- link "Vinfast VF 7":
+  - /url: /vinfast-cars/vf-7/
+- text: Rs. 35.00 - 45.00 Lakh Sep 2025 (Tentative)
+- img "Skoda Kushaq facelift"
+- link "Skoda Kushaq facelift":
+  - /url: /skoda-cars/kushaq-facelift/
+- text: Rs. 11.00 - 19.00 Lakh Sep 2025 (Tentative) Showing Estimated Prices
+- link "All Upcoming Cars":
+  - /url: /upcoming-cars/
+- heading "Cars by Fuel Type" [level=2]
+- list:
+  - listitem: Electric Cars
+  - listitem: Hybrid Cars
+  - listitem: CNG Cars
+- img "Mahindra BE 6"
+- link "Mahindra BE 6":
+  - /url: /mahindra-cars/be-6/
+- text: Rs. 18.90 - 28.54 Lakh View Price Breakup
+- img "Mahindra XEV 9e"
+- link "Mahindra XEV 9e":
+  - /url: /mahindra-cars/xev-9e/
+- text: Rs. 21.90 - 31.25 Lakh View Price Breakup
+- img "Tata Harrier EV"
+- link "Tata Harrier EV":
+  - /url: /tata-cars/harrier-ev/
+- text: Rs. 21.49 - 30.23 Lakh View Price Breakup
+- img "Tata Punch EV"
+- link "Tata Punch EV":
+  - /url: /tata-cars/punch-ev/
+- text: Rs. 9.99 - 14.44 Lakh View Price Breakup
+- img "MG Windsor EV"
+- link "MG Windsor EV":
+  - /url: /mg-cars/windsor-ev/
+- text: Rs. 12.00 - 15.81 Lakh View Price Breakup
+- img "Tata Nexon EV"
+- link "Tata Nexon EV":
+  - /url: /tata-cars/nexon-ev/
+- text: Rs. 12.49 - 17.19 Lakh View Price Breakup
+- img "Tata Tiago EV"
+- link "Tata Tiago EV":
+  - /url: /tata-cars/tiago-ev/
+- text: Rs. 7.99 - 11.14 Lakh View Price Breakup
+- img "Tata Curvv EV"
+- link "Tata Curvv EV":
+  - /url: /tata-cars/curvv-ev/
+- text: Rs. 17.49 - 22.24 Lakh View Price Breakup
+- img "MG Comet EV"
+- link "MG Comet EV":
+  - /url: /mg-cars/comet-ev/
+- text: Rs. 6.24 - 8.82 Lakh View Price Breakup Showing Avg. Ex-Showroom Price, Select City
+- link "All Electric Cars":
+  - /url: /new/electric-cars/
+- heading "Compare Cars" [level=2]
+- link "Hyundai Creta Hyundai Creta Rs. 11.11 Lakh onwards VS Kia Seltos Kia Seltos Rs. 11.19 Lakh onwards":
+  - /url: /compare-cars/kia-seltos-vs-hyundai-creta/
+  - img "Hyundai Creta"
+  - text: Hyundai Creta Rs. 11.11 Lakh onwards VS
+  - img "Kia Seltos"
+  - text: Kia Seltos Rs. 11.19 Lakh onwards
+- link "Compare Now":
+  - /url: /compare-cars/kia-seltos-vs-hyundai-creta/
+- link "Mahindra Scorpio N Mahindra Scorpio N Rs. 13.99 Lakh onwards VS Mahindra XUV700 Mahindra XUV700 Rs. 14.49 Lakh onwards":
+  - /url: /compare-cars/mahindra-xuv700-vs-mahindra-scorpio-n/
+  - img "Mahindra Scorpio N"
+  - text: Mahindra Scorpio N Rs. 13.99 Lakh onwards VS
+  - img "Mahindra XUV700"
+  - text: Mahindra XUV700 Rs. 14.49 Lakh onwards
+- link "Compare Now":
+  - /url: /compare-cars/mahindra-xuv700-vs-mahindra-scorpio-n/
+- link "Tata Nexon Tata Nexon Rs. 8.00 Lakh onwards VS Mahindra XUV 3XO Mahindra XUV 3XO Rs. 7.99 Lakh onwards":
+  - /url: /compare-cars/mahindra-xuv-3xo-vs-tata-nexon/
+  - img "Tata Nexon"
+  - text: Tata Nexon Rs. 8.00 Lakh onwards VS
+  - img "Mahindra XUV 3XO"
+  - text: Mahindra XUV 3XO Rs. 7.99 Lakh onwards
+- link "Compare Now":
+  - /url: /compare-cars/mahindra-xuv-3xo-vs-tata-nexon/
+- link "Maruti Suzuki Brezza Maruti Brezza Rs. 8.69 Lakh onwards VS Maruti Suzuki Fronx Maruti Fronx Rs. 7.59 Lakh onwards":
+  - /url: /compare-cars/maruti-suzuki-fronx-vs-maruti-suzuki-brezza/
+  - img "Maruti Suzuki Brezza"
+  - text: Maruti Brezza Rs. 8.69 Lakh onwards VS
+  - img "Maruti Suzuki Fronx"
+  - text: Maruti Fronx Rs. 7.59 Lakh onwards
+- link "Compare Now":
+  - /url: /compare-cars/maruti-suzuki-fronx-vs-maruti-suzuki-brezza/
+- link "Toyota Urban Cruiser Hyryder Toyota Urban Cruiser Hyryder Rs. 11.34 Lakh onwards VS Maruti Suzuki Grand Vitara Maruti Grand Vitara Rs. 11.42 Lakh onwards":
+  - /url: /compare-cars/toyota-hyryder-vs-maruti-suzuki-grand-vitara/
+  - img "Toyota Urban Cruiser Hyryder"
+  - text: Toyota Urban Cruiser Hyryder Rs. 11.34 Lakh onwards VS
+  - img "Maruti Suzuki Grand Vitara"
+  - text: Maruti Grand Vitara Rs. 11.42 Lakh onwards
+- link "Compare Now":
+  - /url: /compare-cars/toyota-hyryder-vs-maruti-suzuki-grand-vitara/
+- link "Mahindra XUV700 Mahindra XUV700 Rs. 14.49 Lakh onwards VS Tata Safari Tata Safari Rs. 15.50 Lakh onwards":
+  - /url: /compare-cars/tata-safari-vs-mahindra-xuv700/
+  - img "Mahindra XUV700"
+  - text: Mahindra XUV700 Rs. 14.49 Lakh onwards VS
+  - img "Tata Safari"
+  - text: Tata Safari Rs. 15.50 Lakh onwards
+- link "Compare Now":
+  - /url: /compare-cars/tata-safari-vs-mahindra-xuv700/
+- link "Mahindra XUV 3XO Mahindra XUV 3XO Rs. 7.99 Lakh onwards VS Skoda Kylaq Skoda Kylaq Rs. 8.25 Lakh onwards":
+  - /url: /compare-cars/skoda-kylaq-vs-mahindra-xuv-3xo/
+  - img "Mahindra XUV 3XO"
+  - text: Mahindra XUV 3XO Rs. 7.99 Lakh onwards VS
+  - img "Skoda Kylaq"
+  - text: Skoda Kylaq Rs. 8.25 Lakh onwards
+- link "Compare Now":
+  - /url: /compare-cars/skoda-kylaq-vs-mahindra-xuv-3xo/
+- link "Renault Triber Renault Triber Rs. 6.30 Lakh onwards VS Maruti Suzuki Ertiga Maruti Ertiga Rs. 9.12 Lakh onwards":
+  - /url: /compare-cars/renault-triber-vs-maruti-suzuki-ertiga/
+  - img "Renault Triber"
+  - text: Renault Triber Rs. 6.30 Lakh onwards VS
+  - img "Maruti Suzuki Ertiga"
+  - text: Maruti Ertiga Rs. 9.12 Lakh onwards
+- link "Compare Now":
+  - /url: /compare-cars/renault-triber-vs-maruti-suzuki-ertiga/
+- link "Skoda Kylaq Skoda Kylaq Rs. 8.25 Lakh onwards VS Skoda Kushaq Skoda Kushaq Rs. 10.99 Lakh onwards":
+  - /url: /compare-cars/skoda-kushaq-vs-skoda-kylaq/
+  - img "Skoda Kylaq"
+  - text: Skoda Kylaq Rs. 8.25 Lakh onwards VS
+  - img "Skoda Kushaq"
+  - text: Skoda Kushaq Rs. 10.99 Lakh onwards
+- link "Compare Now":
+  - /url: /compare-cars/skoda-kushaq-vs-skoda-kylaq/
+- link "Compare Cars of Your Choice":
+  - /url: /compare-cars/
+- heading "Used Cars By City" [level=2]
+- img "Used Cars in Delhi"
+- link "Delhi":
+  - /url: /used/delhi/
+- paragraph: 11,400+ Cars
+- paragraph: From Rs. 40,000
+- img "Used Cars in Mumbai"
+- link "Mumbai":
+  - /url: /used/mumbai/
+- paragraph: 9,400+ Cars
+- paragraph: From Rs. 45,000
+- img "Used Cars in Bangalore"
+- link "Bangalore":
+  - /url: /used/bangalore/
+- paragraph: 5,700+ Cars
+- paragraph: From Rs. 40,000
+- img "Used Cars in Pune"
+- link "Pune":
+  - /url: /used/pune/
+- paragraph: 4,700+ Cars
+- paragraph: From Rs. 40,000
+- img "Used Cars in Hyderabad"
+- link "Hyderabad":
+  - /url: /used/hyderabad/
+- paragraph: 5,200+ Cars
+- paragraph: From Rs. 40,000
+- img "Used Cars in Ahmedabad"
+- link "Ahmedabad":
+  - /url: /used/ahmedabad/
+- paragraph: 4,200+ Cars
+- paragraph: From Rs. 35,000
+- img "Used Cars in Chennai"
+- link "Chennai":
+  - /url: /used/chennai/
+- paragraph: 4,000+ Cars
+- paragraph: From Rs. 50,000
+- img "Used Cars in Kolkata"
+- link "Kolkata":
+  - /url: /used/kolkata/
+- paragraph: 2,500+ Cars
+- paragraph: From Rs. 30,000
+- img "Used Cars in Lucknow"
+- link "Lucknow":
+  - /url: /used/lucknow/
+- paragraph: 3,100+ Cars
+- paragraph: From Rs. 50,000
+- img "Used Cars in Jaipur"
+- link "Jaipur":
+  - /url: /used/jaipur/
+- paragraph: 1,900+ Cars
+- paragraph: From Rs. 40,000
+- img "Used Cars in Gurgaon"
+- link "Gurgaon":
+  - /url: /used/gurgaon/
+- paragraph: 5,300+ Cars
+- paragraph: From Rs. 77,207
+- img "Used Cars in Kanpur"
+- link "Kanpur":
+  - /url: /used/kanpur/
+- paragraph: 1,500+ Cars
+- paragraph: From Rs. 40,000
+- img "Used Cars in Chandigarh"
+- link "Chandigarh":
+  - /url: /used/chandigarh/
+- paragraph: 2,300+ Cars
+- paragraph: From Rs. 45,000
+- img "Used Cars in Patna"
+- link "Patna":
+  - /url: /used/patna/
+- paragraph: 900+ Cars
+- paragraph: From Rs. 30,000
+- img "Used Cars in Ranchi"
+- link "Ranchi":
+  - /url: /used/ranchi/
+- paragraph: 800+ Cars
+- paragraph: From Rs. 45,573
+- paragraph: Could not find city you are looking for?
+- link "Explore Cities":
+  - /url: /used/
+- heading "Popular Used Cars in India" [level=2]
+- img "Maruti Suzuki Swift"
+- link "Used Maruti Suzuki Swift":
+  - /url: /used/india/maruti-suzuki-swift/
+- text: "Rs. 50,000 Onwards Explore in:"
+- link "Delhi":
+  - /url: /used/delhi/maruti-suzuki-swift/
+- link "Mumbai":
+  - /url: /used/mumbai/maruti-suzuki-swift/
+- link "Bangalore":
+  - /url: /used/bangalore/maruti-suzuki-swift/
+- img "Maruti Suzuki Swift DZire"
+- link "Used Maruti Suzuki Swift DZire":
+  - /url: /used/india/maruti-suzuki-swift-dzire/
+- text: "Rs. 65,000 Onwards Explore in:"
+- link "Delhi":
+  - /url: /used/delhi/maruti-suzuki-swift-dzire/
+- link "Mumbai":
+  - /url: /used/mumbai/maruti-suzuki-swift-dzire/
+- link "Bangalore":
+  - /url: /used/bangalore/maruti-suzuki-swift-dzire/
+- img "Maruti Suzuki Alto 800"
+- link "Used Maruti Suzuki Alto 800":
+  - /url: /used/india/maruti-suzuki-alto-800/
+- text: "Rs. 50,000 Onwards Explore in:"
+- link "Delhi":
+  - /url: /used/delhi/maruti-suzuki-alto-800/
+- link "Mumbai":
+  - /url: /used/mumbai/maruti-suzuki-alto-800/
+- link "Bangalore":
+  - /url: /used/bangalore/maruti-suzuki-alto-800/
+- img "Hyundai i10"
+- link "Used Hyundai i10":
+  - /url: /used/india/hyundai-i10/
+- text: "Rs. 45,000 Onwards Explore in:"
+- link "Delhi":
+  - /url: /used/delhi/hyundai-i10/
+- link "Mumbai":
+  - /url: /used/mumbai/hyundai-i10/
+- link "Bangalore":
+  - /url: /used/bangalore/hyundai-i10/
+- img "Tata Nexon"
+- link "Used Tata Nexon":
+  - /url: /used/india/tata-nexon/
+- text: "Rs. 3 Lakh Onwards Explore in:"
+- link "Delhi":
+  - /url: /used/delhi/tata-nexon/
+- link "Mumbai":
+  - /url: /used/mumbai/tata-nexon/
+- link "Bangalore":
+  - /url: /used/bangalore/tata-nexon/
+- button "View More Used Cars"
+- heading "Latest Car Updates" [level=2]
+- list:
+  - listitem: Car News
+  - listitem: Expert Reviews
+  - listitem: Videos
+- link "Mahindra Vision S Cabin Showcases New Interior Design Language Mahindra Vision S Cabin Showcases New Interior Design Language By Desirazu Venkat 16 Aug 2025 The Vision S will debut as the next-generation Mahindra Bolero/Neo/Neo+":
+  - /url: /news/mahindra-vision-s-cabin-showcases-new-interior-design-language/
+  - img "Mahindra Vision S Cabin Showcases New Interior Design Language"
+  - text: Mahindra Vision S Cabin Showcases New Interior Design Language
+  - paragraph: By Desirazu Venkat 16 Aug 2025
+  - text: The Vision S will debut as the next-generation Mahindra Bolero/Neo/Neo+
+- link "Mahindra Vision S Concept Breaks Cover, Previews New-gen Bolero Mahindra Vision S Concept Breaks Cover, Previews New-gen Bolero By Aditya Nadkarni 15 Aug 2025 The launches of these new range of SUVs will begin from early next year.":
+  - /url: /news/mahindra-vision-s-concept-breaks-cover-previews-new-gen-bolero/
+  - img "Mahindra Vision S Concept Breaks Cover, Previews New-gen Bolero"
+  - text: Mahindra Vision S Concept Breaks Cover, Previews New-gen Bolero
+  - paragraph: By Aditya Nadkarni 15 Aug 2025
+  - text: The launches of these new range of SUVs will begin from early next year.
+- link "Mahindra Vision SXT Unveiled in India Mahindra Vision SXT Unveiled in India By Ninad Ambre 15 Aug 2025 Mahindra Vision SXT Unveiled in India":
+  - /url: /news/mahindra-vision-sxt-unveiled-in-india/
+  - img "Mahindra Vision SXT Unveiled in India"
+  - text: Mahindra Vision SXT Unveiled in India
+  - paragraph: By Ninad Ambre 15 Aug 2025
+  - text: Mahindra Vision SXT Unveiled in India
+- 'link "Mahindra Vision X Unveiled: Upgraded XUV 3XO? Mahindra Vision X Unveiled: Upgraded XUV 3XO? By Dwij Bhandut 15 Aug 2025 The Vision X is a sub-four-metre SUV, underpinned by Mahindra''s new modular platform, NU_IQ."':
+  - /url: /news/mahindra-vision-x-unveiled-upgraded-xuv-3xo/
+  - 'img "Mahindra Vision X Unveiled: Upgraded XUV 3XO?"'
+  - text: "Mahindra Vision X Unveiled: Upgraded XUV 3XO?"
+  - paragraph: By Dwij Bhandut 15 Aug 2025
+  - text: The Vision X is a sub-four-metre SUV, underpinned by Mahindra's new modular platform, NU_IQ.
+- link "Mahindra Vision T SUV Concept Revealed; to Undercut Thar Roxx Mahindra Vision T SUV Concept Revealed; to Undercut Thar Roxx By Santosh Nair 15 Aug 2025 Mahindra Vision T Unveiled in India":
+  - /url: /news/mahindra-vision-t-suv-concept-revealed-to-undercut-thar-roxx/
+  - img "Mahindra Vision T SUV Concept Revealed; to Undercut Thar Roxx"
+  - text: Mahindra Vision T SUV Concept Revealed; to Undercut Thar Roxx
+  - paragraph: By Santosh Nair 15 Aug 2025
+  - text: Mahindra Vision T Unveiled in India
+- link "All News":
+  - /url: /news/
+- text: Buying a New Car? Ask the Experts 08068441441 (Toll free)
+- contentinfo:
+  - text: Language:English
+  - link "हिंदी":
+    - /url: /hi/
+  - link "About Us":
+    - /url: /about-us/
+  - link "Careers":
+    - /url: /career/
+  - link "Terms & Conditions":
+    - /url: /used/sell/terms/
+  - link "Advertise":
+    - /url: /contactus/
+  - paragraph: Connect with us
+  - link "Facebook":
+    - /url: https://www.facebook.com/CarWale/
+  - link "Twitter":
+    - /url: https://twitter.com/carwale/
+  - link "YouTube":
+    - /url: https://www.youtube.com/user/CARWALE/featured
+  - link "LinkedIn":
+    - /url: https://in.linkedin.com/company/automotive-exchange-private-limited-carwale-com-
+  - link "Instagram":
+    - /url: https://www.instagram.com/carwaleindia/?hl=en
+  - paragraph: Download Mobile App
+  - list:
+    - listitem:
+      - link "CarWale Android App Download CarWale iOS App":
+        - /url: https://apps.apple.com/in/app/carwale-buy-new-used-cars/id910137745
+        - text: CarWale Android App
+        - img "Download CarWale iOS App"
+    - listitem:
+      - link "CarWale Android App Download CarWale Android App":
+        - /url: https://play.google.com/store/apps/details?id=com.carwale&referrer=utm_source%3DCarWaleMsite%26utm_medium%3DFooter%26utm_campaign=CarWale%2520MobilesiteFooter
+        - text: CarWale Android App
+        - img "Download CarWale Android App"
+  - list:
+    - listitem: CarWale
+    - listitem:
+      - link "BikeWale":
+        - /url: https://www.bikewale.com/
+    - listitem:
+      - link "CarTrade":
+        - /url: https://www.cartrade.com/
+    - listitem:
+      - link "Mobility Outlook":
+        - /url: https://www.mobilityoutlook.com/
+    - listitem:
+      - link "OLX":
+        - /url: https://www.olx.in/
+    - listitem: abSure
+  - paragraph: ©CarTrade Tech.
+  - link "Visitor Agreement":
+    - /url: /visitor-agreement/
+  - text: "&"
+  - link "Privacy Policy":
+    - /url: /privacy-policy/
+- paragraph: Login to CarWale
+- paragraph: Login to CarWale for a more personalised experience
+- button "Close Popup"
+- text: Contact Number* +91
+- textbox "Input field"
+- group "Contact Number*"
+- button "Get OTP"
+- text: Or Continue with
+- img "Whatsapp"
+- text: Whatsapp
+```

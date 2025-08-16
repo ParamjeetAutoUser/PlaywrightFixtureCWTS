@@ -1,0 +1,397 @@
+# Page snapshot
+
+```yaml
+- banner:
+  - link "CarWale":
+    - /url: /
+    - img "CarWale"
+  - navigation:
+    - list:
+      - listitem: NEW CARS
+      - listitem: USED CARS
+      - listitem: REVIEWS & NEWS
+  - textbox "Input field"
+- heading "New Cars" [level=1]
+- text: Are you planning on buying a new car? Well, we know that with so many car options available out there, it gets really difficult to find a good car which suits your need. Hence, we have put together a complete list of new cars. Maruti Suzuki, Mahindra and Tata are the 3 most popular car brands. These popular car brands cater to a wide spectrum of budgets and needs, offering a variety of cars from fuel-efficient hatchbacks to spacious SUVs. The 5 most popular cars are
+- link "Renault Triber":
+  - /url: /renault-cars/triber/
+- text: ","
+- link "Mahindra XUV 3XO":
+  - /url: /mahindra-cars/xuv-3xo/
+- text: ","
+- link "Hyundai Creta":
+  - /url: /hyundai-cars/creta/
+- text: ","
+- link "Toyota Urban Cruiser Hyryder":
+  - /url: /toyota-cars/hyryder/
+- text: and
+- link "Mahindra Scorpio N":
+  - /url: /mahindra-cars/scorpio-n/
+- text: . Explore the complete list of cars by exploring different brands or by applying multiple filters such as budget, fuel type, body type etc. You can find the car that suits you best from the list of cars below.
+- button "Read More"
+- heading "All Brands" [level=2]
+- list:
+  - listitem:
+    - link "Maruti Suzuki Cars Maruti Suzuki":
+      - /url: /maruti-suzuki-cars/
+      - img "Maruti Suzuki Cars"
+      - text: Maruti Suzuki
+  - listitem:
+    - link "Mahindra Cars Mahindra":
+      - /url: /mahindra-cars/
+      - img "Mahindra Cars"
+      - text: Mahindra
+  - listitem:
+    - link "Tata Cars Tata":
+      - /url: /tata-cars/
+      - img "Tata Cars"
+      - text: Tata
+  - listitem:
+    - link "Toyota Cars Toyota":
+      - /url: /toyota-cars/
+      - img "Toyota Cars"
+      - text: Toyota
+  - listitem:
+    - link "Hyundai Cars Hyundai":
+      - /url: /hyundai-cars/
+      - img "Hyundai Cars"
+      - text: Hyundai
+  - listitem:
+    - link "Kia Cars Kia":
+      - /url: /kia-cars/
+      - img "Kia Cars"
+      - text: Kia
+  - listitem:
+    - link "BMW Cars BMW":
+      - /url: /bmw-cars/
+      - img "BMW Cars"
+      - text: BMW
+  - listitem:
+    - link "Renault Cars Renault":
+      - /url: /renault-cars/
+      - img "Renault Cars"
+      - text: Renault
+  - listitem:
+    - link "Skoda Cars Skoda":
+      - /url: /skoda-cars/
+      - img "Skoda Cars"
+      - text: Skoda
+  - listitem:
+    - link "MG Cars MG":
+      - /url: /mg-cars/
+      - img "MG Cars"
+      - text: MG
+  - listitem:
+    - link "Mercedes-Benz Cars Mercedes-Benz":
+      - /url: /mercedes-benz-cars/
+      - img "Mercedes-Benz Cars"
+      - text: Mercedes-Benz
+  - listitem:
+    - link "Land Rover Cars Land Rover":
+      - /url: /land-rover-cars/
+      - img "Land Rover Cars"
+      - text: Land Rover
+  - listitem:
+    - link "Honda Cars Honda":
+      - /url: /honda-cars/
+      - img "Honda Cars"
+      - text: Honda
+  - listitem:
+    - link "Volkswagen Cars Volkswagen":
+      - /url: /volkswagen-cars/
+      - img "Volkswagen Cars"
+      - text: Volkswagen
+  - listitem:
+    - link "Citroen Cars Citroen":
+      - /url: /citroen-cars/
+      - img "Citroen Cars"
+      - text: Citroen
+  - listitem:
+    - link "Jeep Cars Jeep":
+      - /url: /jeep-cars/
+      - img "Jeep Cars"
+      - text: Jeep
+  - listitem:
+    - link "Audi Cars Audi":
+      - /url: /audi-cars/
+      - img "Audi Cars"
+      - text: Audi
+  - listitem:
+    - link "Nissan Cars Nissan":
+      - /url: /nissan-cars/
+      - img "Nissan Cars"
+      - text: Nissan
+  - listitem:
+    - link "BYD Cars BYD":
+      - /url: /byd-cars/
+      - img "BYD Cars"
+      - text: BYD
+  - listitem:
+    - link "Porsche Cars Porsche":
+      - /url: /porsche-cars/
+      - img "Porsche Cars"
+      - text: Porsche
+  - listitem:
+    - link "Volvo Cars Volvo":
+      - /url: /volvo-cars/
+      - img "Volvo Cars"
+      - text: Volvo
+  - listitem:
+    - link "Tesla Cars Tesla":
+      - /url: /tesla-cars/
+      - img "Tesla Cars"
+      - text: Tesla
+  - listitem:
+    - link "Lexus Cars Lexus":
+      - /url: /lexus-cars/
+      - img "Lexus Cars"
+      - text: Lexus
+  - listitem:
+    - link "Lamborghini Cars Lamborghini":
+      - /url: /lamborghini-cars/
+      - img "Lamborghini Cars"
+      - text: Lamborghini
+  - listitem:
+    - link "MINI Cars MINI":
+      - /url: /mini-cars/
+      - img "MINI Cars"
+      - text: MINI
+  - listitem:
+    - link "Jaguar Cars Jaguar":
+      - /url: /jaguar-cars/
+      - img "Jaguar Cars"
+      - text: Jaguar
+  - listitem:
+    - link "Rolls-Royce Cars Rolls-Royce":
+      - /url: /rolls-royce-cars/
+      - img "Rolls-Royce Cars"
+      - text: Rolls-Royce
+  - listitem:
+    - link "Ferrari Cars Ferrari":
+      - /url: /ferrari-cars/
+      - img "Ferrari Cars"
+      - text: Ferrari
+  - listitem:
+    - link "Force Motors Cars Force Motors":
+      - /url: /force-motors-cars/
+      - img "Force Motors Cars"
+      - text: Force Motors
+  - listitem:
+    - link "Maserati Cars Maserati":
+      - /url: /maserati-cars/
+      - img "Maserati Cars"
+      - text: Maserati
+  - listitem:
+    - link "Isuzu Cars Isuzu":
+      - /url: /isuzu-cars/
+      - img "Isuzu Cars"
+      - text: Isuzu
+  - listitem:
+    - link "Aston Martin Cars Aston Martin":
+      - /url: /aston-martin-cars/
+      - img "Aston Martin Cars"
+      - text: Aston Martin
+  - listitem:
+    - link "McLaren Cars McLaren":
+      - /url: /mclaren-cars/
+      - img "McLaren Cars"
+      - text: McLaren
+  - listitem:
+    - link "Bentley Cars Bentley":
+      - /url: /bentley-cars/
+      - img "Bentley Cars"
+      - text: Bentley
+  - listitem:
+    - link "Lotus Cars Lotus":
+      - /url: /lotus-cars/
+      - img "Lotus Cars"
+      - text: Lotus
+- button "[object Object]": View More Brands
+- text: AD
+- heading "Find The Cars Of Your Choice" [level=2]
+- list:
+  - listitem: Budget
+  - listitem: Body Type
+  - listitem: Fuel Type
+  - listitem: Transmission
+  - listitem: Seating Capacity
+- link "Under 5 Lakh":
+  - /url: /new/best-cars-under-5-lakh/
+- link "Under 6 Lakh":
+  - /url: /new/best-cars-under-6-lakh/
+- link "Under 7 Lakh":
+  - /url: /new/best-cars-under-7-lakh/
+- link "Under 8 Lakh":
+  - /url: /new/best-cars-under-8-lakh/
+- link "Under 10 Lakh":
+  - /url: /new/best-cars-under-10-lakh/
+- link "Under 15 Lakh":
+  - /url: /new/best-cars-under-15-lakh/
+- link "Under 20 Lakh":
+  - /url: /new/best-cars-under-20-lakh/
+- link "Under 25 Lakh":
+  - /url: /new/best-cars-under-25-lakh/
+- link "Under 30 Lakh":
+  - /url: /new/best-cars-under-30-lakh/
+- link "Luxury Cars":
+  - /url: /new/best-luxury-cars/
+- heading "Featured Cars" [level=2]
+- list:
+  - listitem: Trending
+  - listitem: Popular
+  - listitem: Upcoming
+- img "Renault Triber"
+- link "Renault Triber":
+  - /url: /renault-cars/triber/
+- text: Rs. 6.30 Lakh onwards Avg. Ex-Showroom price Show price in my city Just Launched 23
+- superscript: rd
+- text: Jul
+- img "Mahindra XUV 3XO"
+- link "Mahindra XUV 3XO":
+  - /url: /mahindra-cars/xuv-3xo/
+- text: Rs. 7.99 Lakh onwards Avg. Ex-Showroom price Show price in my city
+- img "Hyundai Creta"
+- link "Hyundai Creta":
+  - /url: /hyundai-cars/creta/
+- text: Rs. 11.11 Lakh onwards Avg. Ex-Showroom price Show price in my city
+- img "Toyota Urban Cruiser Hyryder"
+- link "Toyota Urban Cruiser Hyryder":
+  - /url: /toyota-cars/hyryder/
+- text: Rs. 11.34 Lakh onwards Avg. Ex-Showroom price Show price in my city
+- img "Mahindra Scorpio N"
+- link "Mahindra Scorpio N":
+  - /url: /mahindra-cars/scorpio-n/
+- text: Rs. 13.99 Lakh onwards Avg. Ex-Showroom price Show price in my city
+- img "Mahindra XUV700"
+- link "Mahindra XUV700":
+  - /url: /mahindra-cars/xuv700/
+- text: Rs. 14.49 Lakh onwards Avg. Ex-Showroom price Show price in my city
+- img "Maruti Suzuki Brezza"
+- link "Maruti Brezza":
+  - /url: /maruti-suzuki-cars/brezza/
+- text: Rs. 8.69 Lakh onwards Avg. Ex-Showroom price Show price in my city
+- img "Tata Nexon"
+- link "Tata Nexon":
+  - /url: /tata-cars/nexon/
+- text: Rs. 8.00 Lakh onwards Avg. Ex-Showroom price Show price in my city
+- img "MG Cyberster"
+- link "MG Cyberster":
+  - /url: /mg-cars/cyberster/
+- text: Rs. 75.00 Lakh onwards Avg. Ex-Showroom price Show price in my city Just Launched 25
+- superscript: th
+- text: Jul
+- heading "Get Offers on Popular Cars" [level=2]
+- img "Jeep Compass"
+- link "Jeep Compass":
+  - /url: /jeep-cars/compass/
+- text: Rs. 18.99 Lakh onwards
+- button "Offers"
+- img "Renault Kiger"
+- link "Renault Kiger":
+  - /url: /renault-cars/kiger/
+- text: Rs. 6.15 Lakh onwards
+- button "Offers"
+- img "Toyota Glanza"
+- link "Toyota Glanza":
+  - /url: /toyota-cars/glanza/
+- text: Rs. 6.90 Lakh onwards
+- button "Offers"
+- img "Nissan Magnite"
+- link "Nissan Magnite":
+  - /url: /nissan-cars/magnite/
+- text: Rs. 6.14 Lakh onwards
+- button "Offers"
+- img "Honda City"
+- link "Honda City":
+  - /url: /honda-cars/city/
+- text: Rs. 12.42 Lakh onwards
+- button "Offers"
+- img "Skoda Slavia"
+- link "Skoda Slavia":
+  - /url: /skoda-cars/slavia/
+- text: Rs. 10.49 Lakh onwards
+- button "Offers"
+- img "Volkswagen Virtus"
+- link "Volkswagen Virtus":
+  - /url: /volkswagen-cars/virtus/
+- text: Rs. 11.56 Lakh onwards
+- button "Offers"
+- img "Honda Elevate"
+- link "Honda Elevate":
+  - /url: /honda-cars/elevate/
+- text: Rs. 11.95 Lakh onwards
+- button "Offers"
+- text: AD
+- list:
+  - listitem:
+    - link "Home":
+      - /url: /
+  - listitem: New Cars
+- text: Buying a New Car? Ask the Experts 08068441441 (Toll free)
+- contentinfo:
+  - text: Language:English
+  - link "हिंदी":
+    - /url: /hi/new-cars/
+  - link "About Us":
+    - /url: /about-us/
+  - link "Careers":
+    - /url: /career/
+  - link "Terms & Conditions":
+    - /url: /used/sell/terms/
+  - link "Advertise":
+    - /url: /contactus/
+  - paragraph: Connect with us
+  - link "Facebook":
+    - /url: https://www.facebook.com/CarWale/
+  - link "Twitter":
+    - /url: https://twitter.com/carwale/
+  - link "YouTube":
+    - /url: https://www.youtube.com/user/CARWALE/featured
+  - link "LinkedIn":
+    - /url: https://in.linkedin.com/company/automotive-exchange-private-limited-carwale-com-
+  - link "Instagram":
+    - /url: https://www.instagram.com/carwaleindia/?hl=en
+  - paragraph: Download Mobile App
+  - list:
+    - listitem:
+      - link "CarWale Android App Download CarWale iOS App":
+        - /url: https://apps.apple.com/in/app/carwale-buy-new-used-cars/id910137745
+        - text: CarWale Android App
+        - img "Download CarWale iOS App"
+    - listitem:
+      - link "CarWale Android App Download CarWale Android App":
+        - /url: https://play.google.com/store/apps/details?id=com.carwale&referrer=utm_source%3DCarWaleMsite%26utm_medium%3DFooter%26utm_campaign=CarWale%2520MobilesiteFooter
+        - text: CarWale Android App
+        - img "Download CarWale Android App"
+  - list:
+    - listitem: CarWale
+    - listitem:
+      - link "BikeWale":
+        - /url: https://www.bikewale.com/
+    - listitem:
+      - link "CarTrade":
+        - /url: https://www.cartrade.com/
+    - listitem:
+      - link "Mobility Outlook":
+        - /url: https://www.mobilityoutlook.com/
+    - listitem:
+      - link "OLX":
+        - /url: https://www.olx.in/
+    - listitem: abSure
+  - paragraph: ©CarTrade Tech.
+  - link "Visitor Agreement":
+    - /url: /visitor-agreement/
+  - text: "&"
+  - link "Privacy Policy":
+    - /url: /privacy-policy/
+- paragraph: Login to CarWale
+- paragraph: Login to CarWale for a more personalised experience
+- button "Close Popup"
+- text: Contact Number* +91
+- textbox "Input field"
+- group "Contact Number*"
+- button "Get OTP"
+- text: Or Continue with
+- img "Whatsapp"
+- text: Whatsapp
+```

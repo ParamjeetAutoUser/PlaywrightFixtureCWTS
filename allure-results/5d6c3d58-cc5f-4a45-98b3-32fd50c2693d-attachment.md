@@ -1,0 +1,543 @@
+# Page snapshot
+
+```yaml
+- banner:
+  - link "CarWale":
+    - /url: /
+    - img "CarWale"
+  - navigation:
+    - list:
+      - listitem: NEW CARS
+      - listitem: USED CARS
+      - listitem: REVIEWS & NEWS
+  - textbox "Input field"
+- iframe
+- heading "BMW Cars" [level=1]
+- text: BMW car price starts at Rs 46.90 Lakh for the cheapest model which is 2 Series Gran Coupe and the price of most expensive model, which is XM starts at Rs 2.60 Crore. BMW offers 22 car models in India, including 9 cars in SUV category, 8 cars in Sedan category, 1 car in Convertible category, 4 cars in Coupe category.
+- paragraph: Bavarian Motor Works (Bayerische Motoren Worke in German) or BMW is a German luxury automobile manufacturer that was founded back in 1916. Headquartered in Munich, the brand made its debut in India in 2006. The Indian arm of the company has its headquarters in Gurugram while their factory is located in Chennai.
+- paragraph: BMW India has a wide range of products ranging from sedan to SUV’s and even sports-cars. The model line-up includes the 3 Series, 5 Series, 7 Series, X1, X3, X4, X5, X7, 3 Series GT, 6 Series GT. Models from the M and Z range including the M2 Competition, M4 Coupe, M5 Competition, M760 Li and the Z4 are CBU units imported into the country.
+- paragraph: Premium small car brand Mini also works under the BMW India division, similar to the Motorrad division. In the near future, BMW plans to launch models including the all-new X6, BMW i8 Roadster and the 8 Series. These models could also be displayed at the 2020 Auto Expo ahead of their launch.
+- heading "BMW Cars Price List (July 2025) in India" [level=2]
+- text: "BMW car price starts at Rs. 46.90 Lakh and goes upto Rs. 2.60 Crore (Avg. ex-showroom). The prices for the top 5 popular BMW Cars are:"
+- link "BMW 2 Series Gran Coupe Price":
+  - /url: /bmw-cars/2-series-gran-coupe/#variants
+- text: is Rs. 46.90 Lakh,
+- link "BMW M5 Price":
+  - /url: /bmw-cars/m5/#variants
+- text: is Rs. 1.99 Crore,
+- link "BMW X1 Price":
+  - /url: /bmw-cars/x1/#variants
+- text: is Rs. 50.80 Lakh,
+- link "BMW M340i Price":
+  - /url: /bmw-cars/m340i/#variants
+- text: is Rs. 75.90 Lakh and
+- link "BMW 3 Series LWB Price":
+  - /url: /bmw-cars/3-series-lwb/#variants
+- text: is Rs. 62.00 Lakh.
+- table:
+  - rowgroup:
+    - row "MODEL PRICE":
+      - cell "MODEL"
+      - cell "PRICE"
+  - rowgroup:
+    - row "BMW 2 Series Gran Coupe Rs. 46.90 Lakh":
+      - cell "BMW 2 Series Gran Coupe"
+      - cell "Rs. 46.90 Lakh"
+    - row "BMW M5 Rs. 1.99 Crore":
+      - cell "BMW M5"
+      - cell "Rs. 1.99 Crore"
+    - row "BMW X1 Rs. 50.80 Lakh":
+      - cell "BMW X1"
+      - cell "Rs. 50.80 Lakh"
+    - row "BMW M340i Rs. 75.90 Lakh":
+      - cell "BMW M340i"
+      - cell "Rs. 75.90 Lakh"
+    - row "BMW 3 Series LWB Rs. 62.00 Lakh":
+      - cell "BMW 3 Series LWB"
+      - cell "Rs. 62.00 Lakh"
+    - row "BMW 5 Series Rs. 74.40 Lakh":
+      - cell "BMW 5 Series"
+      - cell "Rs. 74.40 Lakh"
+    - row "BMW 7 Series Rs. 1.84 Crore":
+      - cell "BMW 7 Series"
+      - cell "Rs. 1.84 Crore"
+    - row "BMW M4 Rs. 1.56 Crore":
+      - cell "BMW M4"
+      - cell "Rs. 1.56 Crore"
+    - row "BMW X7 Rs. 1.31 Crore":
+      - cell "BMW X7"
+      - cell "Rs. 1.31 Crore"
+    - row "BMW Z4 Rs. 92.90 Lakh":
+      - cell "BMW Z4"
+      - cell "Rs. 92.90 Lakh"
+    - row "BMW X5 Rs. 97.80 Lakh":
+      - cell "BMW X5"
+      - cell "Rs. 97.80 Lakh"
+    - row "BMW X3 Rs. 75.80 Lakh":
+      - cell "BMW X3"
+      - cell "Rs. 75.80 Lakh"
+    - row "BMW M8 Rs. 2.44 Crore":
+      - cell "BMW M8"
+      - cell "Rs. 2.44 Crore"
+    - row "BMW M2 Rs. 1.03 Crore":
+      - cell "BMW M2"
+      - cell "Rs. 1.03 Crore"
+    - row "BMW XM Rs. 2.60 Crore":
+      - cell "BMW XM"
+      - cell "Rs. 2.60 Crore"
+    - row "BMW iX1 LWB Rs. 49.00 Lakh":
+      - cell "BMW iX1 LWB"
+      - cell "Rs. 49.00 Lakh"
+    - row "BMW X4 M40i Rs. 96.20 Lakh":
+      - cell "BMW X4 M40i"
+      - cell "Rs. 96.20 Lakh"
+    - row "BMW i7 Rs. 2.05 Crore":
+      - cell "BMW i7"
+      - cell "Rs. 2.05 Crore"
+    - row "BMW i4 Rs. 72.50 Lakh":
+      - cell "BMW i4"
+      - cell "Rs. 72.50 Lakh"
+    - row "BMW iX1 Rs. 66.90 Lakh":
+      - cell "BMW iX1"
+      - cell "Rs. 66.90 Lakh"
+    - row "BMW i5 Rs. 1.20 Crore":
+      - cell "BMW i5"
+      - cell "Rs. 1.20 Crore"
+    - row "BMW iX Rs. 1.21 Crore":
+      - cell "BMW iX"
+      - cell "Rs. 1.21 Crore"
+- button "...more"
+- heading "BMW Car Models" [level=2]
+- text: Filter By Make Budget Body Type More Filter Sort by
+- combobox "Select field":
+  - option "Select option" [disabled]
+  - option "Popularity" [selected]
+  - option "Price - Low to High"
+  - option "Price - High to Low"
+- list:
+  - listitem:
+    - link "Launched On 17th Jul BMW 2 Series Gran Coupe":
+      - /url: /bmw-cars/2-series-gran-coupe/
+      - text: Launched On 17
+      - superscript: th
+      - text: Jul
+      - img "BMW 2 Series Gran Coupe"
+    - img "rating icon"
+    - paragraph: 5/5
+    - text: 4 Ratings
+    - link "BMW 2 Series Gran Coupe":
+      - /url: /bmw-cars/2-series-gran-coupe/
+      - heading "BMW 2 Series Gran Coupe" [level=3]
+    - text: 16 kmpl | 154 bhp Rs. 46.90 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW M5":
+      - /url: /bmw-cars/m5/
+      - img "BMW M5"
+    - img "rating icon"
+    - paragraph: 4.9/5
+    - text: 72 Ratings
+    - link "BMW M5":
+      - /url: /bmw-cars/m5/
+      - heading "BMW M5" [level=3]
+    - text: 717 bhp Rs. 1.99 Crore onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW X1":
+      - /url: /bmw-cars/x1/
+      - img "BMW X1"
+    - img "rating icon"
+    - paragraph: 4.5/5
+    - text: 88 Ratings
+    - link "BMW X1":
+      - /url: /bmw-cars/x1/
+      - heading "BMW X1" [level=3]
+    - text: 5 Star Safety | 16-20 kmpl | 134-148 bhp Rs. 50.80 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW M340i":
+      - /url: /bmw-cars/m340i/
+      - img "BMW M340i"
+    - img "rating icon"
+    - paragraph: 4.8/5
+    - text: 105 Ratings
+    - link "BMW M340i":
+      - /url: /bmw-cars/m340i/
+      - heading "BMW M340i" [level=3]
+    - text: 5 Star Safety | 13 kmpl | 369 bhp Rs. 75.90 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW 3 Series LWB":
+      - /url: /bmw-cars/3-series-lwb/
+      - img "BMW 3 Series LWB"
+    - img "rating icon"
+    - paragraph: 4.9/5
+    - text: 11 Ratings
+    - link "BMW 3 Series LWB":
+      - /url: /bmw-cars/3-series-lwb/
+      - heading "BMW 3 Series LWB" [level=3]
+    - text: 188-255 bhp Rs. 62.00 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW 5 Series":
+      - /url: /bmw-cars/5-series/
+      - img "BMW 5 Series"
+    - img "rating icon"
+    - paragraph: 4.9/5
+    - text: 17 Ratings
+    - link "BMW 5 Series":
+      - /url: /bmw-cars/5-series/
+      - heading "BMW 5 Series" [level=3]
+    - text: 5 Star Safety | 15 kmpl | 255 bhp Rs. 74.40 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW 7 Series":
+      - /url: /bmw-cars/7-series/
+      - img "BMW 7 Series"
+    - img "rating icon"
+    - paragraph: 4.8/5
+    - text: 54 Ratings
+    - link "BMW 7 Series":
+      - /url: /bmw-cars/7-series/
+      - heading "BMW 7 Series" [level=3]
+    - text: 12-16 kmpl | 282-375 bhp Rs. 1.84 Crore onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW M4":
+      - /url: /bmw-cars/m4/
+      - img "BMW M4"
+    - img "rating icon"
+    - paragraph: 4.8/5
+    - text: 50 Ratings
+    - link "BMW M4":
+      - /url: /bmw-cars/m4/
+      - heading "BMW M4" [level=3]
+    - text: 5 Star Safety | 10 kmpl | 523-543 bhp Rs. 1.56 Crore onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW X7":
+      - /url: /bmw-cars/x7/
+      - img "BMW X7"
+    - img "rating icon"
+    - paragraph: 4.7/5
+    - text: 45 Ratings
+    - link "BMW X7":
+      - /url: /bmw-cars/x7/
+      - heading "BMW X7" [level=3]
+    - text: 11-14 kmpl | 335-375 bhp Rs. 1.31 Crore onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW Z4":
+      - /url: /bmw-cars/z4/
+      - img "BMW Z4"
+    - img "rating icon"
+    - paragraph: 4.7/5
+    - text: 61 Ratings
+    - link "BMW Z4":
+      - /url: /bmw-cars/z4/
+      - heading "BMW Z4" [level=3]
+    - text: 5 Star Safety | 12 kmpl | 335 bhp Rs. 92.90 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW X5":
+      - /url: /bmw-cars/x5/
+      - img "BMW X5"
+    - img "rating icon"
+    - paragraph: 5/5
+    - text: 30 Ratings
+    - link "BMW X5":
+      - /url: /bmw-cars/x5/
+      - heading "BMW X5" [level=3]
+    - text: 12 kmpl | 282-375 bhp Rs. 97.80 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW X3":
+      - /url: /bmw-cars/x3/
+      - img "BMW X3"
+    - img "rating icon"
+    - paragraph: 4.8/5
+    - text: 6 Ratings
+    - link "BMW X3":
+      - /url: /bmw-cars/x3/
+      - heading "BMW X3" [level=3]
+    - text: 5 Star Safety | 13-17 kmpl | 188-194 bhp Rs. 75.80 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW M8":
+      - /url: /bmw-cars/m8/
+      - img "BMW M8"
+    - img "rating icon"
+    - paragraph: 4.8/5
+    - text: 76 Ratings
+    - link "BMW M8":
+      - /url: /bmw-cars/m8/
+      - heading "BMW M8" [level=3]
+    - text: 6-8 kmpl | 591-617 bhp Rs. 2.44 Crore onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW M2":
+      - /url: /bmw-cars/m2/
+      - img "BMW M2"
+    - img "rating icon"
+    - paragraph: 4.7/5
+    - text: 42 Ratings
+    - link "BMW M2":
+      - /url: /bmw-cars/m2/
+      - heading "BMW M2" [level=3]
+    - text: 10 kmpl | 453-473 bhp Rs. 1.03 Crore onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW XM":
+      - /url: /bmw-cars/xm/
+      - img "BMW XM"
+    - img "rating icon"
+    - paragraph: 4.7/5
+    - text: 71 Ratings
+    - link "BMW XM":
+      - /url: /bmw-cars/xm/
+      - heading "BMW XM" [level=3]
+    - text: 61 kmpl | 483-644 bhp Rs. 2.60 Crore onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW iX1 LWB":
+      - /url: /bmw-cars/ix1-lwb/
+      - img "BMW iX1 LWB"
+    - img "rating icon"
+    - paragraph: 4.7/5
+    - text: 7 Ratings
+    - link "BMW iX1 LWB":
+      - /url: /bmw-cars/ix1-lwb/
+      - heading "BMW iX1 LWB" [level=3]
+    - text: Rs. 49.00 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW X4 M40i":
+      - /url: /bmw-cars/x4/
+      - img "BMW X4 M40i"
+    - img "rating icon"
+    - paragraph: 4.6/5
+    - text: 12 Ratings
+    - link "BMW X4 M40i":
+      - /url: /bmw-cars/x4/
+      - heading "BMW X4 M40i" [level=3]
+    - text: 5 Star Safety | 10 kmpl | 355 bhp Rs. 96.20 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW i7":
+      - /url: /bmw-cars/i7/
+      - img "BMW i7"
+    - img "rating icon"
+    - paragraph: 4.8/5
+    - text: 17 Ratings
+    - link "BMW i7":
+      - /url: /bmw-cars/i7/
+      - heading "BMW i7" [level=3]
+    - text: Rs. 2.05 Crore onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW i4":
+      - /url: /bmw-cars/i4/
+      - img "BMW i4"
+    - img "rating icon"
+    - paragraph: 4.6/5
+    - text: 12 Ratings
+    - link "BMW i4":
+      - /url: /bmw-cars/i4/
+      - heading "BMW i4" [level=3]
+    - text: Rs. 72.50 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW iX1":
+      - /url: /bmw-cars/ix1/
+      - img "BMW iX1"
+    - img "rating icon"
+    - paragraph: 4.4/5
+    - text: 7 Ratings
+    - link "BMW iX1":
+      - /url: /bmw-cars/ix1/
+      - heading "BMW iX1" [level=3]
+    - text: Rs. 66.90 Lakh onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW i5":
+      - /url: /bmw-cars/i5/
+      - img "BMW i5"
+    - img "rating icon"
+    - paragraph: 4/5
+    - text: 1 Ratings
+    - link "BMW i5":
+      - /url: /bmw-cars/i5/
+      - heading "BMW i5" [level=3]
+    - text: 601 bhp Rs. 1.20 Crore onwards Avg. Ex-Showroom price Get Best Offer
+  - listitem:
+    - link "BMW iX":
+      - /url: /bmw-cars/ix/
+      - img "BMW iX"
+    - img "rating icon"
+    - paragraph: 4.6/5
+    - text: 8 Ratings
+    - link "BMW iX":
+      - /url: /bmw-cars/ix/
+      - heading "BMW iX" [level=3]
+    - text: Rs. 1.21 Crore onwards Avg. Ex-Showroom price Get Best Offer
+- iframe
+- heading "Similar Brands" [level=2]
+- list:
+  - listitem:
+    - link "Mercedes-Benz Cars Mercedes-Benz":
+      - /url: /mercedes-benz-cars/
+      - img "Mercedes-Benz Cars"
+      - text: Mercedes-Benz
+  - listitem:
+    - link "Jeep Cars Jeep":
+      - /url: /jeep-cars/
+      - img "Jeep Cars"
+      - text: Jeep
+  - listitem:
+    - link "Audi Cars Audi":
+      - /url: /audi-cars/
+      - img "Audi Cars"
+      - text: Audi
+  - listitem:
+    - link "BYD Cars BYD":
+      - /url: /byd-cars/
+      - img "BYD Cars"
+      - text: BYD
+  - listitem:
+    - link "Land Rover Cars Land Rover":
+      - /url: /land-rover-cars/
+      - img "Land Rover Cars"
+      - text: Land Rover
+  - listitem:
+    - link "Volvo Cars Volvo":
+      - /url: /volvo-cars/
+      - img "Volvo Cars"
+      - text: Volvo
+  - listitem:
+    - link "Tesla Cars Tesla":
+      - /url: /tesla-cars/
+      - img "Tesla Cars"
+      - text: Tesla
+  - listitem:
+    - link "Lexus Cars Lexus":
+      - /url: /lexus-cars/
+      - img "Lexus Cars"
+      - text: Lexus
+  - listitem:
+    - link "MINI Cars MINI":
+      - /url: /mini-cars/
+      - img "MINI Cars"
+      - text: MINI
+- button "[object Object]": View More Brands
+- text: AD
+- heading "Car Buyer's Tools" [level=2]
+- link "Locate Dealer BMW Dealers Locate BMW Dealers":
+  - /url: /new/bmw-dealers/
+  - img "Locate Dealer"
+  - text: BMW Dealers Locate BMW Dealers
+- link "Instant Car Loan Instant Car Loan Apply and Get Best Car Loan Offers within minutes":
+  - /url: /car-loan/?pageId=105&propertyId=57&newPageId=5&origin=1
+  - img "Instant Car Loan"
+  - text: Instant Car Loan Apply and Get Best Car Loan Offers within minutes
+- heading "Popular Brands" [level=2]
+- list:
+  - listitem:
+    - link "Maruti Suzuki Cars Maruti Suzuki":
+      - /url: /maruti-suzuki-cars/
+      - img "Maruti Suzuki Cars"
+      - text: Maruti Suzuki
+  - listitem:
+    - link "Mahindra Cars Mahindra":
+      - /url: /mahindra-cars/
+      - img "Mahindra Cars"
+      - text: Mahindra
+  - listitem:
+    - link "Tata Cars Tata":
+      - /url: /tata-cars/
+      - img "Tata Cars"
+      - text: Tata
+  - listitem:
+    - link "Toyota Cars Toyota":
+      - /url: /toyota-cars/
+      - img "Toyota Cars"
+      - text: Toyota
+  - listitem:
+    - link "Hyundai Cars Hyundai":
+      - /url: /hyundai-cars/
+      - img "Hyundai Cars"
+      - text: Hyundai
+  - listitem:
+    - link "Kia Cars Kia":
+      - /url: /kia-cars/
+      - img "Kia Cars"
+      - text: Kia
+  - listitem:
+    - link "Renault Cars Renault":
+      - /url: /renault-cars/
+      - img "Renault Cars"
+      - text: Renault
+  - listitem:
+    - link "Skoda Cars Skoda":
+      - /url: /skoda-cars/
+      - img "Skoda Cars"
+      - text: Skoda
+  - listitem:
+    - link "MG Cars MG":
+      - /url: /mg-cars/
+      - img "MG Cars"
+      - text: MG
+- button "[object Object]": View More Brands
+- text: AD
+- list:
+  - listitem:
+    - link "Home":
+      - /url: /
+  - listitem: BMW Cars
+- text: Buying a New Car? Ask the Experts 08068441441 (Toll free)
+- contentinfo:
+  - text: Language:English
+  - link "हिंदी":
+    - /url: /hi/bmw-cars/
+  - link "About Us":
+    - /url: /about-us/
+  - link "Careers":
+    - /url: /career/
+  - link "Terms & Conditions":
+    - /url: /used/sell/terms/
+  - link "Advertise":
+    - /url: /contactus/
+  - paragraph: Connect with us
+  - link "Facebook":
+    - /url: https://www.facebook.com/CarWale/
+  - link "Twitter":
+    - /url: https://twitter.com/carwale/
+  - link "YouTube":
+    - /url: https://www.youtube.com/user/CARWALE/featured
+  - link "LinkedIn":
+    - /url: https://in.linkedin.com/company/automotive-exchange-private-limited-carwale-com-
+  - link "Instagram":
+    - /url: https://www.instagram.com/carwaleindia/?hl=en
+  - paragraph: Download Mobile App
+  - list:
+    - listitem:
+      - link "CarWale Android App Download CarWale iOS App":
+        - /url: https://apps.apple.com/in/app/carwale-buy-new-used-cars/id910137745
+        - text: CarWale Android App
+        - img "Download CarWale iOS App"
+    - listitem:
+      - link "CarWale Android App Download CarWale Android App":
+        - /url: https://play.google.com/store/apps/details?id=com.carwale&referrer=utm_source%3DCarWaleMsite%26utm_medium%3DFooter%26utm_campaign=CarWale%2520MobilesiteFooter
+        - text: CarWale Android App
+        - img "Download CarWale Android App"
+  - list:
+    - listitem: CarWale
+    - listitem:
+      - link "BikeWale":
+        - /url: https://www.bikewale.com/
+    - listitem:
+      - link "CarTrade":
+        - /url: https://www.cartrade.com/
+    - listitem:
+      - link "Mobility Outlook":
+        - /url: https://www.mobilityoutlook.com/
+    - listitem:
+      - link "OLX":
+        - /url: https://www.olx.in/
+    - listitem: abSure
+  - paragraph: ©CarTrade Tech.
+  - link "Visitor Agreement":
+    - /url: /visitor-agreement/
+  - text: "&"
+  - link "Privacy Policy":
+    - /url: /privacy-policy/
+- paragraph: Login to CarWale
+- paragraph: Login to CarWale for a more personalised experience
+- button "Close Popup"
+- text: Contact Number* +91
+- textbox "Input field"
+- group "Contact Number*"
+- button "Get OTP"
+- text: Or Continue with
+- img "Whatsapp"
+- text: Whatsapp
+```

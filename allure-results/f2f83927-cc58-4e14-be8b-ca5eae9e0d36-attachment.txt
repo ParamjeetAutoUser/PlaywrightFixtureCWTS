@@ -1,0 +1,3 @@
+Searching for car: bmw
+Header of New Cars Page: New Cars
+Searching for car: hyundai

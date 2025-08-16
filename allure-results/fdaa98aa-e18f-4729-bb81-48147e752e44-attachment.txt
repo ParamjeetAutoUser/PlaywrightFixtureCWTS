@@ -1,0 +1,8 @@
+Searching for car: bmw
+Header of New Cars Page: New Cars
+Searching for car: toyota
+Header of New Cars Page: New Cars
+Searching for car: honda
+Header of New Cars Page: New Cars
+Searching for car: hyundai
+Header of New Cars Page: New Cars

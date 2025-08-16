@@ -1,0 +1,70 @@
+Searching for car: bmw
+Header of New Cars Page: New Cars
+Car Title: BMW Cars
+Car Name: BMW 2 Series Gran Coupe, Car Price: Rs. 46.90 Lakh
+Car Name: BMW M5, Car Price: Rs. 1.99 Crore
+Car Name: BMW X1, Car Price: Rs. 50.80 Lakh
+Car Name: BMW M340i, Car Price: Rs. 75.90 Lakh
+Car Name: BMW 3 Series LWB, Car Price: Rs. 62.00 Lakh
+Car Name: BMW 5 Series, Car Price: Rs. 74.40 Lakh
+Car Name: BMW 7 Series, Car Price: Rs. 1.84 Crore
+Car Name: BMW M4, Car Price: Rs. 1.56 Crore
+Car Name: BMW X7, Car Price: Rs. 1.31 Crore
+Car Name: BMW Z4, Car Price: Rs. 92.90 Lakh
+Car Name: BMW X5, Car Price: Rs. 97.80 Lakh
+Car Name: BMW X3, Car Price: Rs. 75.80 Lakh
+Car Name: BMW M8, Car Price: Rs. 2.44 Crore
+Car Name: BMW M2, Car Price: Rs. 1.03 Crore
+Car Name: BMW XM, Car Price: Rs. 2.60 Crore
+Car Name: BMW iX1 LWB, Car Price: Rs. 96.20 Lakh
+Car Name: BMW X4 M40i, Car Price: Rs. 1.20 Crore
+[
+  { cname: 'BMW 2 Series Gran Coupe', cprice: 'Rs. 46.90 Lakh' },
+  { cname: 'BMW M5', cprice: 'Rs. 1.99 Crore' },
+  { cname: 'BMW X1', cprice: 'Rs. 50.80 Lakh' },
+  { cname: 'BMW M340i', cprice: 'Rs. 75.90 Lakh' },
+  { cname: 'BMW 3 Series LWB', cprice: 'Rs. 62.00 Lakh' },
+  { cname: 'BMW 5 Series', cprice: 'Rs. 74.40 Lakh' },
+  { cname: 'BMW 7 Series', cprice: 'Rs. 1.84 Crore' },
+  { cname: 'BMW M4', cprice: 'Rs. 1.56 Crore' },
+  { cname: 'BMW X7', cprice: 'Rs. 1.31 Crore' },
+  { cname: 'BMW Z4', cprice: 'Rs. 92.90 Lakh' },
+  { cname: 'BMW X5', cprice: 'Rs. 97.80 Lakh' },
+  { cname: 'BMW X3', cprice: 'Rs. 75.80 Lakh' },
+  { cname: 'BMW M8', cprice: 'Rs. 2.44 Crore' },
+  { cname: 'BMW M2', cprice: 'Rs. 1.03 Crore' },
+  { cname: 'BMW XM', cprice: 'Rs. 2.60 Crore' },
+  { cname: 'BMW iX1 LWB', cprice: 'Rs. 96.20 Lakh' },
+  { cname: 'BMW X4 M40i', cprice: 'Rs. 1.20 Crore' }
+]
+Searching for car: hyundai
+Header of New Cars Page: New Cars
+Car Title: Hyundai Cars
+Car Name: Hyundai Creta, Car Price: Rs. 11.11 Lakh
+Car Name: Hyundai Venue, Car Price: Rs. 7.94 Lakh
+Car Name: Hyundai Exter, Car Price: Rs. 6.21 Lakh
+Car Name: Hyundai Grand i10 Nios, Car Price: Rs. 5.98 Lakh
+Car Name: Hyundai Verna, Car Price: Rs. 11.07 Lakh
+Car Name: Hyundai i20, Car Price: Rs. 7.51 Lakh
+Car Name: Hyundai Aura, Car Price: Rs. 6.54 Lakh
+Car Name: Hyundai Alcazar, Car Price: Rs. 14.99 Lakh
+Car Name: Hyundai Creta Electric, Car Price: Rs. 9.99 Lakh
+Car Name: Hyundai i20 N Line, Car Price: Rs. 29.27 Lakh
+Car Name: Hyundai Tucson, Car Price: Rs. 16.93 Lakh
+Car Name: Hyundai Creta N Line, Car Price: Rs. 46.05 Lakh
+Car Name: Hyundai Ioniq 5, Car Price: Rs. 12.15 Lakh
+[
+  { cname: 'Hyundai Creta', cprice: 'Rs. 11.11 Lakh' },
+  { cname: 'Hyundai Venue', cprice: 'Rs. 7.94 Lakh' },
+  { cname: 'Hyundai Exter', cprice: 'Rs. 6.21 Lakh' },
+  { cname: 'Hyundai Grand i10 Nios', cprice: 'Rs. 5.98 Lakh' },
+  { cname: 'Hyundai Verna', cprice: 'Rs. 11.07 Lakh' },
+  { cname: 'Hyundai i20', cprice: 'Rs. 7.51 Lakh' },
+  { cname: 'Hyundai Aura', cprice: 'Rs. 6.54 Lakh' },
+  { cname: 'Hyundai Alcazar', cprice: 'Rs. 14.99 Lakh' },
+  { cname: 'Hyundai Creta Electric', cprice: 'Rs. 9.99 Lakh' },
+  { cname: 'Hyundai i20 N Line', cprice: 'Rs. 29.27 Lakh' },
+  { cname: 'Hyundai Tucson', cprice: 'Rs. 16.93 Lakh' },
+  { cname: 'Hyundai Creta N Line', cprice: 'Rs. 46.05 Lakh' },
+  { cname: 'Hyundai Ioniq 5', cprice: 'Rs. 12.15 Lakh' }
+]
